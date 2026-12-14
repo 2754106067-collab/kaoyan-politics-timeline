@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="考研政治百年时间轴背诵图谱：会议、事件、文献、口号、意义，一页串联 1840—2026。">
+  <title>考研政治 · 百年时间轴背诵图谱</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"><i id="readProgress"></i></div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <div class="brand">
+          <span class="brand-mark">研</span>
+          <span>2027 考研政治 · 史纲 / 毛中特 / 习思想</span>
+        </div>
+        <div class="seal" aria-hidden="true">必背<br>图谱</div>
+      </div>
+
+      <h1>百年时间轴<span>背诵图谱</span></h1>
+      <p class="lede">把会议、事件、文献、口号和意义串成一条线。<br>先记“时间—关键词”，再展开“发生了什么—为什么重要”。</p>
+
+      <div class="hero-meta" aria-label="图谱统计">
+        <div><b id="statNodes">—</b><span>关键节点</span></div>
+        <div><b id="statMeetings">—</b><span>重要会议</span></div>
+        <div><b id="statDocs">—</b><span>文献著作</span></div>
+        <div><b id="statHot">—</b><span>高频必背</span></div>
+      </div>
+
+      <div class="hero-foot">
+        <span>1840 → 2026</span>
+        <span>五个历史时期</span>
+        <span>一张图建立框架</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toolbar" id="toolbar" aria-label="筛选与操作">
+    <div class="toolbar-inner">
+      <div class="toolbar-row toolbar-row-main">
+        <label class="search" for="searchInput">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+          <input id="searchInput" type="search" placeholder="搜索：遵义 / 土地法 / 两个务必 / 中国式现代化" autocomplete="off" spellcheck="false">
+          <kbd>/</kbd>
+        </label>
+
+        <div class="tool-actions">
+          <label class="chip-check"><input type="checkbox" id="hotOnly"><span>只看高频</span></label>
+          <label class="chip-check"><input type="checkbox" id="unmemOnly"><span>只看未背</span></label>
+          <button class="btn btn-ghost" id="toggleAll" type="button">全部收起</button>
+          <button class="btn btn-dark" id="reciteBtn" type="button">背诵模式</button>
+          <button class="btn btn-red" id="printBtn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6"></path><rect x="4" y="9" width="16" height="8" rx="2"></rect><path d="M7 15h10v6H7z"></path></svg>
+            打印 / PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="toolbar-row toolbar-row-filter">
+        <div class="filter-set" id="periodFilter" aria-label="按历史时期筛选"></div>
+        <span class="filter-divider" aria-hidden="true"></span>
+        <div class="filter-set" id="typeFilter" aria-label="按类型筛选"></div>
+
+        <div class="progress-box">
+          <div class="progress-num"><b id="progressDone">0</b><span id="progressTotal">/ 0</span></div>
+          <div class="progress-text">
+            <span>背诵进度</span>
+            <i class="progress-track"><i id="progressBar"></i></i>
+          </div>
+          <button class="link-btn" id="resetProgress" type="button">重置</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="overview" aria-labelledby="overviewTitle">
+      <div class="overview-head">
+        <div>
+          <p class="eyebrow">OVERVIEW</p>
+          <h2 id="overviewTitle">先看全局，再走时间线</h2>
+        </div>
+        <p>点击任一时期，直接跳到对应时间轴。每个节点都可勾选“已背”，进度自动保存在本机。</p>
+      </div>
+      <div class="period-grid" id="periodGrid"></div>
+    </section>
+
+    <div id="timelineWrap" class="timeline-wrap" aria-live="polite"></div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <b>没有找到匹配的节点</b>
+      <p>试试缩短关键词，或取消“只看高频 / 只看未背”筛选。</p>
+      <button class="btn btn-ghost" id="clearFilters" type="button">清空筛选</button>
+    </div>
+
+    <section class="recite" id="recite" aria-labelledby="reciteTitle">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">QUICK RECITE</p>
+          <h2 id="reciteTitle">考前速记 · 把散点连成网</h2>
+        </div>
+        <p>时间轴负责“纵向串线”，下面的专题负责“横向对比”。先背框架，再填细节。</p>
+      </div>
+
+      <div class="theory-block">
+        <div class="block-title">
+          <h3>三次理论飞跃</h3>
+          <span>马克思主义中国化时代化</span>
+        </div>
+        <div class="theory-grid" id="theoryGrid"></div>
+      </div>
+
+      <div class="numbers-block">
+        <div class="block-title">
+          <h3>数字速记</h3>
+          <span>考场上最容易被“数字”卡住</span>
+        </div>
+        <div class="numbers-grid" id="numbersGrid"></div>
+      </div>
+
+      <div class="study-grid">
+        <article class="panel panel-mnemonic">
+          <div class="panel-head">
+            <h3>会议口诀</h3>
+            <span>按时间顺序念三遍</span>
+          </div>
+          <div class="mnemonic" id="mnemonic"></div>
+          <p class="panel-note">口诀只负责“顺序 + 关键词”，正式作答时仍要写全称和完整表述。</p>
+        </article>
+
+        <article class="panel panel-confusion">
+          <div class="panel-head">
+            <h3>易混时间点</h3>
+            <span>同一年的多件事，重点区分</span>
+          </div>
+          <div class="confusion-list" id="confusionList"></div>
+        </article>
+      </div>
+
+      <div class="tables" id="tables"></div>
+
+      <div class="golden-block">
+        <div class="block-title">
+          <h3>必背金句</h3>
+          <span>口号 / 理论 / 文件一一对应</span>
+        </div>
+        <div class="golden-grid" id="goldenGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <b>考研政治 · 百年时间轴背诵图谱</b>
+        <p>整理口径：以《中国共产党简史》、党的二十大及二十届历次全会精神为依据；2026 年时政截至 11 月。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.gov.cn/zhengce/202510/content_7045626.htm" target="_blank" rel="noopener">二十届四中全会</a>
+        <a href="https://cpc.people.com.cn/BIG5/n1/2026/0313/c64387-40681088.html" target="_blank" rel="noopener">“十五五”规划纲要</a>
+        <a href="https://epaper.gmw.cn/gmrb/html/content/202610/30/content_28659.html" target="_blank" rel="noopener">二十届五中全会公报</a>
+      </div>
+      <p class="footer-note">时间轴用于建立知识框架；具体表述以最新考试大纲和权威文件为准。</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"></path></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

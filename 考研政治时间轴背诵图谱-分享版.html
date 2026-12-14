@@ -1,0 +1,3674 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="考研政治百年时间轴背诵图谱：会议、事件、文献、口号、意义，一页串联 1840—2026。">
+  <meta property="og:title" content="考研政治 · 百年时间轴背诵图谱">
+  <meta property="og:description" content="114 个关键节点，44 个重要会议，58 个高频必背；支持搜索、筛选、背诵模式。">
+  <meta property="og:type" content="website">
+  <title>考研政治 · 百年时间轴背诵图谱（分享版）</title>
+  <style>
+:root {
+  --paper: #f5efe4;
+  --paper-deep: #efe6d6;
+  --card: #fffdf8;
+  --ink: #241f1a;
+  --ink-soft: #3b342c;
+  --muted: #75695b;
+  --muted-light: #9a8c7a;
+  --line: #dfd3c0;
+  --line-soft: #e9ddcb;
+  --red: #a8322a;
+  --red-deep: #7c211b;
+  --gold: #b58a45;
+  --gold-light: #e8c98d;
+  --green: #4f7358;
+  --serif: "Songti SC", "Noto Serif SC", "STSong", "SimSun", "Source Han Serif SC", serif;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --shadow: 0 5px 20px rgba(70, 45, 20, .055);
+  --max: 1180px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 0%, rgba(255, 252, 244, .9), transparent 34%),
+    radial-gradient(circle at 88% 22%, rgba(238, 224, 201, .45), transparent 30%),
+    var(--paper);
+  font-family: var(--sans);
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .28;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(120, 95, 60, .035) 0, rgba(120, 95, 60, .035) 1px, transparent 1px, transparent 4px);
+}
+
+::selection { background: #e9cfa8; color: #42120f; }
+
+button, input { font: inherit; }
+button { color: inherit; }
+a { color: var(--red-deep); text-underline-offset: 3px; }
+svg { display: block; }
+
+.read-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 3px;
+  z-index: 120;
+  background: rgba(124, 33, 27, .08);
+}
+.read-progress i {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), var(--red));
+  transition: width .12s linear;
+}
+
+/* ============ HERO ============ */
+.hero {
+  position: relative;
+  overflow: hidden;
+  color: #f8efdc;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(232, 201, 141, .18), transparent 34%),
+    radial-gradient(circle at 8% 88%, rgba(255, 219, 164, .09), transparent 30%),
+    linear-gradient(132deg, #671a16 0%, #8f2720 46%, #6f1c18 100%);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: .16;
+  background-image:
+    linear-gradient(rgba(255, 232, 190, .2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 232, 190, .2) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(to bottom, black, transparent 78%);
+}
+.hero::after {
+  content: "1840—2026";
+  position: absolute;
+  right: -28px;
+  bottom: -34px;
+  font-family: var(--serif);
+  font-size: clamp(92px, 13vw, 186px);
+  font-weight: 700;
+  letter-spacing: -.05em;
+  color: rgba(255, 240, 214, .045);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 42px 28px 38px;
+}
+.hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #e8d3ad;
+  font-size: 12px;
+  letter-spacing: .12em;
+}
+.brand-mark {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border: 1px solid rgba(232, 211, 173, .55);
+  border-radius: 50%;
+  font-family: var(--serif);
+  font-size: 14px;
+  color: #f4dfb8;
+}
+.seal {
+  display: grid;
+  width: 84px;
+  height: 84px;
+  flex: none;
+  place-items: center;
+  border: 1.5px solid rgba(232, 201, 141, .62);
+  border-radius: 8px;
+  color: var(--gold-light);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.12;
+  letter-spacing: .08em;
+  text-align: center;
+  transform: rotate(-6deg);
+  box-shadow: inset 0 0 0 4px rgba(232, 201, 141, .07);
+}
+
+.hero h1 {
+  margin: 26px 0 16px;
+  font-family: var(--serif);
+  font-size: clamp(46px, 6.8vw, 78px);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: .015em;
+}
+.hero h1 span {
+  display: block;
+  margin-top: 8px;
+  color: var(--gold-light);
+  font-size: .68em;
+  letter-spacing: .18em;
+}
+.lede {
+  max-width: 700px;
+  margin: 0;
+  color: rgba(250, 240, 220, .8);
+  font-size: 14.5px;
+  line-height: 1.95;
+}
+.hero-meta {
+  display: flex;
+  margin-top: 30px;
+}
+.hero-meta > div {
+  padding: 0 28px;
+  border-left: 1px solid rgba(232, 201, 141, .25);
+}
+.hero-meta > div:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+.hero-meta b {
+  display: block;
+  color: var(--gold-light);
+  font-family: var(--serif);
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+.hero-meta span {
+  color: rgba(250, 240, 220, .6);
+  font-size: 10px;
+  letter-spacing: .16em;
+}
+.hero-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 18px;
+  margin-top: 25px;
+  color: rgba(250, 240, 220, .55);
+  font-size: 10.5px;
+  letter-spacing: .14em;
+}
+.hero-foot span { display: inline-flex; align-items: center; gap: 8px; }
+.hero-foot span::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border: 1px solid rgba(232, 201, 141, .65);
+  transform: rotate(45deg);
+}
+
+/* ============ TOOLBAR ============ */
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  border-bottom: 1px solid rgba(192, 174, 147, .55);
+  background: rgba(246, 240, 230, .94);
+  box-shadow: 0 7px 24px rgba(76, 51, 25, .05);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+.toolbar-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 9px 28px 10px;
+}
+.toolbar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.toolbar-row-main { padding-bottom: 8px; border-bottom: 1px dashed var(--line); }
+
+.search {
+  display: flex;
+  height: 38px;
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+  min-width: 240px;
+  padding: 0 9px 0 11px;
+  border: 1px solid #d8cab4;
+  border-radius: 8px;
+  background: var(--card);
+  transition: border-color .18s, box-shadow .18s;
+}
+.search:focus-within {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(181, 138, 69, .12);
+}
+.search svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+  fill: none;
+  stroke: #8d7d68;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+.search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12.5px;
+}
+.search input::placeholder { color: #a49684; }
+.search kbd {
+  flex: none;
+  padding: 1px 5px;
+  border: 1px solid #dfd2bf;
+  border-radius: 4px;
+  background: #f7f1e7;
+  color: #998a76;
+  font-family: var(--sans);
+  font-size: 10px;
+}
+.tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.btn {
+  display: inline-flex;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 13px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .18s, border-color .18s, color .18s, transform .18s;
+}
+.btn:active { transform: translateY(1px); }
+.btn svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.btn-red { border-color: var(--red); background: var(--red); color: #fff9ec; }
+.btn-red:hover { background: var(--red-deep); border-color: var(--red-deep); }
+.btn-dark { border-color: #2f2923; background: #2f2923; color: #fbf2e2; }
+.btn-dark:hover { background: #171411; border-color: #171411; }
+.btn-ghost { border-color: #d6c7b2; background: rgba(255, 253, 248, .45); color: #625646; }
+.btn-ghost:hover { border-color: #b8a58b; background: var(--card); }
+
+.chip-check { position: relative; cursor: pointer; }
+.chip-check input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.chip-check span {
+  display: inline-flex;
+  height: 36px;
+  align-items: center;
+  padding: 0 11px;
+  border: 1px solid #d8cab4;
+  border-radius: 7px;
+  background: rgba(255, 253, 248, .5);
+  color: #6d6153;
+  font-size: 11.5px;
+  white-space: nowrap;
+  transition: background .18s, color .18s, border-color .18s;
+}
+.chip-check input:checked + span {
+  border-color: var(--red);
+  background: var(--red);
+  color: #fff8ea;
+}
+.chip-check input:focus-visible + span { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+.filter-set {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 8px;
+  background: #ece2d2;
+}
+.filter-btn {
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #6e6253;
+  font-size: 11.5px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .16s, color .16s, box-shadow .16s;
+}
+.filter-btn:hover { color: var(--red-deep); }
+.filter-btn.active {
+  background: var(--card);
+  color: var(--red-deep);
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(80, 50, 20, .1);
+}
+.filter-divider { width: 1px; height: 22px; background: var(--line); }
+.toolbar-row-filter { gap: 8px; }
+
+.progress-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+.progress-num { display: flex; align-items: baseline; gap: 2px; }
+.progress-num b {
+  color: var(--red-deep);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1;
+}
+.progress-num span { color: var(--muted-light); font-size: 10px; }
+.progress-text { display: grid; gap: 2px; }
+.progress-text > span { color: var(--muted-light); font-size: 9px; letter-spacing: .1em; }
+.progress-track {
+  display: block;
+  width: 96px;
+  height: 4px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #ded1be;
+}
+.progress-track > i {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--gold), var(--red));
+  transition: width .3s ease;
+}
+.link-btn {
+  padding: 2px 0;
+  border: 0;
+  border-bottom: 1px solid #c9b79f;
+  background: none;
+  color: #8f7e68;
+  font-size: 9.5px;
+  cursor: pointer;
+}
+.link-btn:hover { color: var(--red); border-color: var(--red); }
+
+/* ============ OVERVIEW ============ */
+.overview {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 52px 28px 22px;
+}
+.overview-head,
+.section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+.eyebrow {
+  margin: 0 0 7px;
+  color: var(--gold);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .26em;
+}
+.overview-head h2,
+.section-heading h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: .02em;
+}
+.overview-head > p,
+.section-heading > p {
+  max-width: 440px;
+  margin: 0 0 3px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.85;
+}
+.period-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+.period-card {
+  position: relative;
+  display: flex;
+  min-height: 150px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 17px 15px 14px;
+  overflow: hidden;
+  border: 1px solid #e0d4c1;
+  border-radius: 10px;
+  background: rgba(255, 253, 248, .8);
+  text-align: left;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s, border-color .2s, background .2s;
+}
+.period-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: var(--pc);
+}
+.period-card:hover {
+  transform: translateY(-3px);
+  border-color: #cdbca5;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.period-card.active {
+  border-color: var(--pc);
+  outline: 2px solid var(--pc);
+  outline-offset: -2px;
+  background: var(--card);
+}
+.period-index {
+  color: var(--pc);
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  opacity: .75;
+}
+.period-range {
+  margin-top: 7px;
+  color: var(--muted-light);
+  font-family: var(--serif);
+  font-size: 12px;
+  letter-spacing: .04em;
+}
+.period-card strong {
+  margin-top: 2px;
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.35;
+}
+.period-count {
+  margin-top: auto;
+  padding-top: 13px;
+  color: var(--pc);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .06em;
+}
+.period-keys {
+  margin-top: 4px;
+  color: #9b8d7a;
+  font-size: 9.5px;
+  line-height: 1.6;
+}
+
+/* ============ TIMELINE ============ */
+.timeline-wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 8px 28px 34px;
+}
+.period-section {
+  padding-top: 38px;
+  scroll-margin-top: 128px;
+}
+.period-head {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr) minmax(280px, .95fr);
+  align-items: center;
+  gap: 22px;
+  padding: 18px 0 24px;
+  border-top: 1px solid #d8cab5;
+}
+.period-num {
+  color: var(--pc);
+  font-family: var(--serif);
+  font-size: 47px;
+  font-weight: 700;
+  line-height: 1;
+  opacity: .32;
+}
+.period-head h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 31px;
+  line-height: 1.3;
+  letter-spacing: .01em;
+}
+.period-head .range {
+  margin: 0 0 4px;
+  color: var(--pc);
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+.period-intro {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.timeline { position: relative; }
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  bottom: 9px;
+  left: 119px;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, #d7c8b2 3%, #d7c8b2 97%, transparent);
+}
+.tl-item {
+  display: grid;
+  grid-template-columns: 100px 40px minmax(0, 1fr);
+  align-items: start;
+  margin-bottom: 14px;
+}
+.tl-item[hidden],
+.period-section[hidden] { display: none !important; }
+.tl-date {
+  padding: 20px 14px 0 0;
+  text-align: right;
+}
+.tl-date b {
+  display: block;
+  color: var(--red-deep);
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.02em;
+}
+.tl-date span {
+  color: var(--muted-light);
+  font-size: 10.5px;
+  letter-spacing: .08em;
+}
+.tl-axis {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.tl-axis i {
+  z-index: 1;
+  width: 13px;
+  height: 13px;
+  margin-top: 27px;
+  border: 3px solid var(--paper);
+  border-radius: 50%;
+  background: var(--pc);
+  box-shadow: 0 0 0 1px var(--pc);
+}
+.card-shell { min-width: 0; }
+.card {
+  overflow: hidden;
+  border: 1px solid #e0d4c1;
+  border-left: 3px solid var(--pc);
+  border-radius: 10px;
+  background: var(--card);
+  box-shadow: 0 3px 14px rgba(70, 45, 20, .04);
+  transition: box-shadow .2s, border-color .2s, background .2s;
+}
+.card:hover { box-shadow: var(--shadow); }
+.card summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 15px 13px 18px;
+  list-style: none;
+  cursor: pointer;
+}
+.card summary::-webkit-details-marker { display: none; }
+.head-main { min-width: 0; flex: 1; }
+.card-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 9px;
+  margin-bottom: 5px;
+  color: var(--muted-light);
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+.card-kicker .place { color: #9c8d79; }
+.card-kicker .place::before {
+  content: "·";
+  margin-right: 8px;
+  color: #c6b59e;
+}
+.hot-badge {
+  padding: 2px 5px;
+  border: 1px solid #d8b5a6;
+  border-radius: 3px;
+  color: var(--red);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+.card h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .01em;
+}
+.m-date {
+  display: none;
+  margin-right: 7px;
+  color: var(--red);
+  font-family: var(--serif);
+  font-size: .76em;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+.head-actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  padding-top: 2px;
+}
+.check {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border: 1px solid #d5c6b0;
+  border-radius: 50%;
+  background: var(--card);
+  color: transparent;
+  cursor: pointer;
+  transition: background .18s, border-color .18s, color .18s, transform .18s;
+}
+.check svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.check:hover { border-color: var(--green); color: var(--green); transform: scale(1.05); }
+.tl-item.done .check { border-color: var(--green); background: var(--green); color: #fff; }
+.chev {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  color: #a29584;
+  transition: transform .2s;
+}
+.chev svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+details[open] .chev { transform: rotate(180deg); }
+.tl-item.done .card { background: #fbfdf9; }
+.tl-item.done .card h3 { color: #405a46; }
+
+.card-body {
+  margin-top: 0;
+  padding: 12px 18px 16px;
+  border-top: 1px dashed #e4d7c3;
+}
+.row {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 12px;
+  padding: 5px 0;
+}
+.row .label,
+.callout .label {
+  padding-top: 3px;
+  color: var(--muted-light);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+.row p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 12.5px;
+  line-height: 1.9;
+}
+.callout {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 12px;
+  margin: 7px 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+.callout.quote {
+  border-left: 2px solid var(--gold);
+  background: #fbf2df;
+}
+.callout.quote .label { color: #9a6d2e; }
+.callout.quote p {
+  margin: 0;
+  color: #6e241c;
+  font-family: var(--serif);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+.callout.doc {
+  border-left: 2px solid #a99a84;
+  background: #f3f0e9;
+}
+.callout.doc p {
+  margin: 0;
+  color: #5f5548;
+  font-size: 11.5px;
+  line-height: 1.8;
+}
+.meaning {
+  margin-top: 7px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  background: #fdf8ee;
+}
+.meaning .label { color: var(--red); }
+.meaning p { color: #4b4136; }
+.memo {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 8px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  background: #f6eae4;
+}
+.memo .tag {
+  flex: none;
+  margin-top: 2px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: var(--red-deep);
+  color: #f8e5c8;
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: .12em;
+}
+.memo p {
+  margin: 0;
+  color: #65231d;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+/* recitation mode */
+body.recite-active .card { border-left-color: var(--red); }
+body.recite-active .card-body { background: #fffaf0; }
+body.recite-active .period-head { border-top-color: var(--red); }
+
+/* ============ EMPTY ============ */
+.empty-state {
+  max-width: 600px;
+  margin: 36px auto 60px;
+  padding: 36px;
+  border: 1px dashed #cdbba2;
+  border-radius: 12px;
+  background: rgba(255, 253, 248, .65);
+  text-align: center;
+}
+.empty-state b { font-family: var(--serif); font-size: 21px; }
+.empty-state p { margin: 8px 0 18px; color: var(--muted); font-size: 12px; }
+
+/* ============ RECITE SECTION ============ */
+.recite {
+  max-width: var(--max);
+  margin: 18px auto 0;
+  padding: 52px 28px 70px;
+  border-top: 2px solid #2f2923;
+}
+.section-heading { margin-bottom: 28px; }
+.block-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 13px;
+}
+.block-title h3,
+.panel-head h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 21px;
+  line-height: 1.35;
+}
+.block-title > span,
+.panel-head > span {
+  color: var(--muted-light);
+  font-size: 10px;
+  letter-spacing: .06em;
+}
+.theory-block { margin-bottom: 40px; }
+.theory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.theory-card {
+  position: relative;
+  padding: 19px 18px 17px;
+  border: 1px solid #e0d4c1;
+  border-top: 4px solid var(--tc);
+  border-radius: 9px;
+  background: var(--card);
+  box-shadow: 0 3px 14px rgba(70, 45, 20, .035);
+}
+.theory-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+.theory-no {
+  color: var(--tc);
+  font-family: var(--serif);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+.theory-label {
+  color: #aa9b87;
+  font-size: 8.5px;
+  letter-spacing: .12em;
+}
+.theory-card h3 {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.35;
+}
+.theory-answer {
+  margin: 0 0 10px;
+  color: #5c5042;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+.theory-content {
+  padding-top: 9px;
+  border-top: 1px dashed #e5d8c5;
+  color: var(--muted);
+  font-size: 10.5px;
+  line-height: 1.8;
+}
+.theory-status {
+  margin-top: 11px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: #f5ecdd;
+  color: #7b5b32;
+  font-size: 9.5px;
+  line-height: 1.6;
+}
+
+.numbers-block { margin-bottom: 40px; }
+.numbers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+}
+.number-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 14px 13px;
+  border: 1px solid #e2d6c3;
+  border-radius: 8px;
+  background: var(--card);
+}
+.number-card > b {
+  flex: none;
+  min-width: 28px;
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: .95;
+}
+.number-card h4 {
+  margin: 0 0 4px;
+  font-family: var(--serif);
+  font-size: 13.5px;
+  line-height: 1.35;
+}
+.number-card p {
+  margin: 0;
+  color: #6a5e50;
+  font-size: 9.5px;
+  line-height: 1.65;
+}
+.number-card em {
+  display: inline-block;
+  margin-top: 7px;
+  color: #a18f78;
+  font-size: 8.5px;
+  font-style: normal;
+  letter-spacing: .05em;
+}
+
+.study-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+.panel {
+  padding: 20px;
+  border: 1px solid #e0d4c1;
+  border-radius: 10px;
+  background: var(--card);
+}
+.panel-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 13px;
+}
+.panel-mnemonic {
+  position: relative;
+  overflow: hidden;
+  border-color: #6f2b25;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(232, 201, 141, .12), transparent 40%),
+    #7c211b;
+  color: #f7e8cf;
+}
+.panel-mnemonic::after {
+  content: "背";
+  position: absolute;
+  right: 10px;
+  bottom: -20px;
+  color: rgba(255, 240, 214, .06);
+  font-family: var(--serif);
+  font-size: 130px;
+  line-height: 1;
+}
+.panel-mnemonic .panel-head h3 { color: #f5dfbb; }
+.panel-mnemonic .panel-head > span { color: rgba(245, 223, 187, .55); }
+.mnemonic {
+  position: relative;
+  z-index: 1;
+  font-family: var(--serif);
+  font-size: 15.5px;
+  line-height: 2.05;
+  letter-spacing: .02em;
+}
+.mnemonic p { margin: 0; }
+.mnemonic p:nth-child(odd) { color: #f7e8cf; }
+.mnemonic p:nth-child(even) { color: #e4c58d; }
+.panel-note {
+  position: relative;
+  z-index: 1;
+  margin: 14px 0 0;
+  padding-top: 11px;
+  border-top: 1px solid rgba(232, 201, 141, .22);
+  color: rgba(247, 232, 207, .55);
+  font-size: 9.5px;
+  line-height: 1.7;
+}
+.confusion-list { display: grid; }
+.confusion-item {
+  display: grid;
+  grid-template-columns: 83px 1.1fr 1.2fr;
+  gap: 10px;
+  align-items: start;
+  padding: 8px 0;
+  border-top: 1px dashed #e5d8c5;
+}
+.confusion-item:first-child { border-top: 0; }
+.confusion-item b {
+  color: var(--red);
+  font-family: var(--serif);
+  font-size: 10.5px;
+  line-height: 1.65;
+}
+.confusion-item p {
+  margin: 0;
+  color: #5b5043;
+  font-size: 10.5px;
+  line-height: 1.65;
+}
+.confusion-item .point { color: #8a7254; }
+
+.tables { display: grid; gap: 16px; margin-bottom: 42px; }
+.table-block {
+  overflow: hidden;
+  border: 1px solid #e0d4c1;
+  border-radius: 10px;
+  background: var(--card);
+}
+.table-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 18px 12px;
+  border-bottom: 1px solid #e9dcc9;
+}
+.table-head h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 18px;
+}
+.table-head p {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+.table-scroll { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+th {
+  padding: 9px 12px;
+  background: #f0e6d6;
+  color: #5d4d3a;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-align: left;
+  white-space: nowrap;
+}
+td {
+  padding: 10px 12px;
+  border-top: 1px solid #eee2d1;
+  color: #514639;
+  line-height: 1.75;
+  vertical-align: top;
+}
+tbody tr:nth-child(even) td { background: #fcf8f0; }
+td:first-child { color: #6f261f; font-weight: 600; }
+
+.golden-block { margin-top: 38px; }
+.golden-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.golden-item {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 9px 11px;
+  border: 1px solid #e4d8c5;
+  border-radius: 6px;
+  background: rgba(255, 253, 248, .7);
+}
+.golden-item b {
+  color: #6e241c;
+  font-family: var(--serif);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.golden-item span {
+  flex: none;
+  color: #9b8b76;
+  font-size: 8.5px;
+  letter-spacing: .02em;
+}
+
+/* ============ FOOTER ============ */
+.footer {
+  background: #26221d;
+  color: #d9cdb9;
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 16px 40px;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 34px 28px;
+}
+.footer b { color: #f1dfc1; font-family: var(--serif); font-size: 15px; }
+.footer p { margin: 7px 0 0; color: #a99b87; font-size: 10px; line-height: 1.8; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-content: start; justify-content: flex-end; }
+.footer-links a {
+  color: #c9b48f;
+  font-size: 10px;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(201, 180, 143, .35);
+}
+.footer-note { grid-column: 1 / -1; padding-top: 13px; border-top: 1px solid rgba(255, 255, 255, .1); }
+
+/* ============ BACK TOP / TOAST ============ */
+.back-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 80;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid #cdbba2;
+  border-radius: 50%;
+  background: rgba(255, 253, 248, .94);
+  box-shadow: 0 4px 14px rgba(60, 35, 10, .12);
+  color: var(--red-deep);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity .2s, transform .2s;
+}
+.back-top.show { opacity: 1; pointer-events: auto; transform: none; }
+.back-top svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 130;
+  padding: 9px 15px;
+  border: 1px solid rgba(232, 201, 141, .35);
+  border-radius: 6px;
+  background: rgba(38, 34, 29, .94);
+  color: #f4e4c8;
+  font-size: 11.5px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 10px);
+  transition: opacity .2s, transform .2s;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1080px) {
+  .period-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .period-card { min-height: 138px; }
+  .numbers-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hero-meta > div { padding: 0 20px; }
+}
+
+@media (max-width: 900px) {
+  .toolbar-row-main { flex-wrap: wrap; }
+  .search { flex-basis: 100%; }
+  .tool-actions { width: 100%; justify-content: flex-end; }
+  .toolbar-row-filter { flex-wrap: wrap; }
+  .progress-box { margin-left: 0; }
+  .period-head { grid-template-columns: 60px minmax(0, 1fr); gap: 14px; }
+  .period-intro { grid-column: 2; }
+  .theory-grid { grid-template-columns: 1fr; }
+  .study-grid { grid-template-columns: 1fr; }
+  .golden-grid { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .footer-links { justify-content: flex-start; }
+}
+
+@media (max-width: 760px) {
+  .toolbar { position: relative; }
+  .hero-inner { padding: 32px 18px 30px; }
+  .hero h1 { margin-top: 20px; }
+  .hero-meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px 0; margin-top: 24px; }
+  .hero-meta > div { padding: 0 10px; }
+  .hero-meta > div:first-child { padding-left: 0; }
+  .hero-meta b { font-size: 25px; }
+  .hero-foot { margin-top: 20px; gap: 6px 12px; }
+  .seal { width: 68px; height: 68px; font-size: 15px; }
+  .brand { font-size: 10.5px; }
+  .toolbar-inner { padding: 8px 14px 9px; }
+  .toolbar-row-filter { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+  .toolbar-row-filter::-webkit-scrollbar { display: none; }
+  .filter-set { flex-wrap: nowrap; }
+  .progress-box { flex: none; }
+  .overview, .timeline-wrap, .recite { padding-left: 14px; padding-right: 14px; }
+  .overview { padding-top: 34px; }
+  .overview-head, .section-heading { display: block; }
+  .overview-head > p, .section-heading > p { margin-top: 10px; }
+  .overview-head h2, .section-heading h2 { font-size: 26px; }
+  .period-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .period-card { min-height: 128px; }
+  .period-section { padding-top: 28px; scroll-margin-top: 10px; }
+  .period-head { grid-template-columns: 44px minmax(0, 1fr); gap: 10px; padding: 14px 0 18px; }
+  .period-num { font-size: 34px; }
+  .period-head h2 { font-size: 25px; }
+  .period-intro { font-size: 11.5px; }
+  .timeline::before { left: 19px; }
+  .tl-item { grid-template-columns: 36px minmax(0, 1fr); margin-bottom: 11px; }
+  .tl-date { display: none; }
+  .tl-axis i { width: 11px; height: 11px; margin-top: 24px; border-width: 2px; }
+  .card summary { padding: 13px 12px 12px 14px; gap: 8px; }
+  .card h3 { font-size: 18px; }
+  .m-date { display: inline; }
+  .card-body { padding: 11px 14px 14px; }
+  .row, .callout { grid-template-columns: 64px minmax(0, 1fr); gap: 9px; }
+  .row p { font-size: 12px; }
+  .callout.quote p { font-size: 14px; }
+  .theory-grid { gap: 9px; }
+  .numbers-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .number-card { padding: 12px; gap: 9px; }
+  .number-card > b { font-size: 29px; }
+  .confusion-item { grid-template-columns: 76px 1fr; }
+  .confusion-item .point { grid-column: 2; }
+  .table-head { display: block; }
+  table { min-width: 640px; }
+  .footer-inner { padding: 28px 18px; }
+  .back-top { right: 14px; bottom: 14px; }
+}
+
+@media (max-width: 460px) {
+  .hero h1 { font-size: 39px; }
+  .hero h1 span { font-size: .62em; letter-spacing: .12em; }
+  .hero-meta { grid-template-columns: repeat(2, 1fr); }
+  .hero-meta > div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .seal { display: none; }
+  .tool-actions { justify-content: flex-start; }
+  .btn, .chip-check span { height: 33px; padding: 0 9px; font-size: 10.5px; }
+  .period-grid { grid-template-columns: 1fr; }
+  .period-card { min-height: 0; }
+  .period-keys { display: none; }
+  .block-title { display: block; }
+  .block-title > span { display: block; margin-top: 2px; }
+  .panel { padding: 15px; }
+  .mnemonic { font-size: 14px; line-height: 1.95; }
+  .golden-item { display: block; }
+  .golden-item span { display: block; margin-top: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+/* ============ PRINT ============ */
+@media print {
+  @page { size: A4 portrait; margin: 11mm 9mm 12mm; }
+
+  html, body {
+    background: #fff !important;
+    color: #111;
+    font-size: 8pt;
+  }
+  body::before,
+  .read-progress,
+  .toolbar,
+  .back-top,
+  .toast,
+  .hero .seal,
+  .hero-foot,
+  .check,
+  .chev,
+  .footer-links,
+  .empty-state { display: none !important; }
+
+  a { color: inherit; text-decoration: none; }
+
+  .hero {
+    padding: 0 0 4mm;
+    border-bottom: 2pt solid var(--red);
+    background: #fff !important;
+    color: #111;
+  }
+  .hero::before, .hero::after { display: none; }
+  .hero-inner { max-width: none; padding: 0; }
+  .hero-top { display: none; }
+  .hero h1 {
+    margin: 0 0 2mm;
+    color: var(--red-deep);
+    font-size: 23pt;
+    line-height: 1.1;
+  }
+  .hero h1 span {
+    display: inline;
+    margin-left: 5mm;
+    color: var(--red);
+    font-size: 15pt;
+    letter-spacing: .08em;
+  }
+  .lede { max-width: none; color: #444; font-size: 8.5pt; line-height: 1.55; }
+  .hero-meta { margin-top: 3mm; }
+  .hero-meta > div { padding: 0 6mm; border-color: #ddd; }
+  .hero-meta > div:first-child { padding-left: 0; }
+  .hero-meta b { color: var(--red-deep); font-size: 14pt; }
+  .hero-meta span { color: #666; font-size: 6.5pt; }
+
+  .overview { max-width: none; padding: 4mm 0 0; }
+  .overview-head { display: none; }
+  .period-grid { grid-template-columns: repeat(5, 1fr); gap: 1.5mm; }
+  .period-card {
+    min-height: 0;
+    padding: 1.8mm 2mm 2mm;
+    border: .4pt solid #ccc;
+    border-radius: 0;
+    background: #fff;
+  }
+  .period-card::before { height: 1mm; }
+  .period-index { font-size: 7pt; }
+  .period-range { margin-top: .5mm; font-size: 6pt; }
+  .period-card strong { margin-top: .5mm; font-size: 7.5pt; }
+  .period-count { padding-top: 1mm; font-size: 5.8pt; }
+  .period-keys { display: none; }
+
+  .timeline-wrap { max-width: none; padding: 1mm 0 0; }
+  .period-section { padding-top: 2mm; }
+  .period-head {
+    display: block;
+    margin-top: 1.5mm;
+    padding: 1.8mm 0 1.6mm;
+    border-top: 1.2pt solid var(--red);
+    break-after: avoid;
+  }
+  .period-num { display: none; }
+  .period-head h2 { display: inline; margin: 0 2mm 0 0; font-size: 12pt; }
+  .period-head .range { display: inline; margin: 0; font-size: 7pt; }
+  .period-intro { margin: .8mm 0 0; color: #555; font-size: 6.5pt; line-height: 1.5; }
+
+  .timeline { position: relative; }
+  .timeline::before {
+    display: block;
+    left: 19mm;
+    top: 2mm;
+    bottom: 2mm;
+    width: .5pt;
+    background: #d8c9b2;
+  }
+  .tl-item {
+    display: grid;
+    grid-template-columns: 16mm 4mm minmax(0, 1fr);
+    margin: 0 0 2.2mm;
+    break-inside: avoid;
+  }
+  .tl-date { display: block; padding: 2.2mm 2mm 0 0; text-align: right; }
+  .tl-date b { font-size: 9.5pt; }
+  .tl-date span { font-size: 6pt; }
+  .tl-axis { display: flex; justify-content: center; }
+  .tl-axis i {
+    width: 2.4mm;
+    height: 2.4mm;
+    margin-top: 3mm;
+    border: 1pt solid #fff;
+    box-shadow: 0 0 0 .4pt var(--pc);
+  }
+  .m-date { display: none; }
+
+  .card {
+    border: .4pt solid #ccc;
+    border-left: 1.1pt solid var(--pc);
+    border-radius: 0;
+    background: #fff !important;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+  .card summary { display: block; padding: 2mm 2.4mm 1.6mm; cursor: default; }
+  .head-actions { display: none; }
+  .card-kicker { margin-bottom: .5mm; color: #666; font-size: 5.8pt; gap: .8mm; }
+  .hot-badge { padding: .2mm .6mm; font-size: 5pt; }
+  .card h3 { font-size: 9.2pt; line-height: 1.3; }
+  .card-body {
+    display: block !important;
+    padding: 1.4mm 2.4mm 2mm;
+    border-top: .4pt dashed #ccc;
+  }
+  details:not([open]) .card-body { display: block !important; }
+  .row, .callout { grid-template-columns: 12mm 1fr; gap: 1.5mm; padding: .5mm 0; }
+  .row p { font-size: 6.7pt; line-height: 1.5; }
+  .row .label, .callout .label { padding-top: .3mm; font-size: 5.5pt !important; }
+  .callout { margin: .7mm 0; padding: 1mm 1.4mm; border-radius: 0; }
+  .callout.quote p { font-size: 7.3pt; line-height: 1.45; }
+  .callout.doc p { font-size: 6.3pt; line-height: 1.45; }
+  .meaning { margin-top: .6mm; padding: .9mm 1.4mm; border-radius: 0; }
+  .memo { margin-top: .7mm; padding: .9mm 1.4mm; border-radius: 0; }
+  .memo p { font-size: 6.4pt; line-height: 1.45; }
+  .memo .tag { padding: .2mm .6mm; font-size: 4.8pt; }
+  .tl-item.done .card { background: #fff !important; }
+  .tl-item.done .card h3 { color: #111; }
+
+  .recite {
+    max-width: none;
+    margin: 0;
+    padding: 3mm 0 0;
+    border-top: 1.5pt solid #222;
+    break-before: page;
+  }
+  .section-heading { display: block; margin-bottom: 3mm; }
+  .section-heading h2 { font-size: 15pt; }
+  .section-heading > p { margin-top: 1mm; color: #555; font-size: 6.5pt; }
+  .block-title { margin-bottom: 1.5mm; }
+  .block-title h3, .panel-head h3 { font-size: 10pt; }
+  .block-title > span, .panel-head > span { font-size: 5.8pt; }
+  .theory-block, .numbers-block { margin-bottom: 3mm; }
+  .theory-grid { grid-template-columns: repeat(3, 1fr); gap: 1.5mm; }
+  .theory-card { padding: 2mm; border-radius: 0; break-inside: avoid; box-shadow: none; }
+  .theory-card h3 { font-size: 8.2pt; }
+  .theory-answer { font-size: 5.8pt; line-height: 1.45; }
+  .theory-content { font-size: 5.4pt; line-height: 1.45; }
+  .theory-status { margin-top: 1mm; padding: .6mm 1mm; font-size: 5pt; }
+  .numbers-grid { grid-template-columns: repeat(4, 1fr); gap: 1.2mm; }
+  .number-card { padding: 1.4mm; border-radius: 0; break-inside: avoid; gap: 1.2mm; }
+  .number-card > b { font-size: 15pt; min-width: 4mm; }
+  .number-card h4 { font-size: 6.8pt; }
+  .number-card p { font-size: 5pt; line-height: 1.4; }
+  .number-card em { font-size: 4.6pt; margin-top: .5mm; }
+  .study-grid { grid-template-columns: .9fr 1.1fr; gap: 1.5mm; margin-bottom: 2.5mm; }
+  .panel { padding: 2mm; border-radius: 0; break-inside: avoid; }
+  .panel-head { margin-bottom: 1mm; }
+  .mnemonic { font-size: 6.8pt; line-height: 1.65; }
+  .panel-note { margin-top: 1mm; padding-top: 1mm; font-size: 5pt; }
+  .confusion-item { grid-template-columns: 14mm 1fr 1.2fr; gap: 1.2mm; padding: .6mm 0; }
+  .confusion-item b, .confusion-item p { font-size: 5.3pt; line-height: 1.42; }
+  .tables { gap: 2mm; margin-bottom: 3mm; }
+  .table-block { border: .4pt solid #ccc; border-radius: 0; break-inside: auto; }
+  .table-head { display: block; padding: 1.4mm 1.6mm 1mm; }
+  .table-head h3 { font-size: 8pt; }
+  .table-head p { font-size: 5pt; }
+  .table-scroll { overflow: visible; }
+  table { min-width: 0; font-size: 5.4pt; }
+  th { padding: 1mm; font-size: 5pt; white-space: normal; }
+  td { padding: 1mm; line-height: 1.4; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; }
+  .golden-block { margin-top: 2.5mm; }
+  .golden-grid { grid-template-columns: repeat(2, 1fr); gap: 1mm; }
+  .golden-item { padding: .8mm 1mm; border-radius: 0; break-inside: avoid; }
+  .golden-item b { font-size: 6.2pt; }
+  .golden-item span { font-size: 4.8pt; }
+  .footer { background: #fff !important; color: #555; border-top: .5pt solid #ccc; margin-top: 2mm; }
+  .footer-inner { display: block; max-width: none; padding: 2mm 0; }
+  .footer b { color: #333; font-size: 7pt; }
+  .footer p { color: #666; font-size: 5.4pt; line-height: 1.5; }
+  .footer-note { padding-top: 1mm; border-top: 0; }
+}
+
+/* 移动端工具条：按钮排成整齐的三列，打印按钮占两格 */
+@media (max-width: 460px) {
+  .tool-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+    width: 100%;
+  }
+  .tool-actions .btn,
+  .tool-actions .chip-check span {
+    width: 100%;
+    justify-content: center;
+  }
+  #printBtn { grid-column: span 2; }
+}
+
+@media print {
+  /* 让每一张对照表尽量完整地留在同一页 */
+  .table-block { break-inside: avoid; }
+}
+
+@media (max-width: 760px) {
+  .table-head::after {
+    content: "← 左右滑动查看完整表格 →";
+    display: block;
+    margin-top: 7px;
+    color: #a18f78;
+    font-size: 9px;
+    letter-spacing: .08em;
+  }
+}
+
+</style>
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"><i id="readProgress"></i></div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <div class="brand">
+          <span class="brand-mark">研</span>
+          <span>2027 考研政治 · 史纲 / 毛中特 / 习思想</span>
+        </div>
+        <div class="seal" aria-hidden="true">必背<br>图谱</div>
+      </div>
+
+      <h1>百年时间轴<span>背诵图谱</span></h1>
+      <p class="lede">把会议、事件、文献、口号和意义串成一条线。<br>先记“时间—关键词”，再展开“发生了什么—为什么重要”。</p>
+
+      <div class="hero-meta" aria-label="图谱统计">
+        <div><b id="statNodes">—</b><span>关键节点</span></div>
+        <div><b id="statMeetings">—</b><span>重要会议</span></div>
+        <div><b id="statDocs">—</b><span>文献著作</span></div>
+        <div><b id="statHot">—</b><span>高频必背</span></div>
+      </div>
+
+      <div class="hero-foot">
+        <span>1840 → 2026</span>
+        <span>五个历史时期</span>
+        <span>一张图建立框架</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toolbar" id="toolbar" aria-label="筛选与操作">
+    <div class="toolbar-inner">
+      <div class="toolbar-row toolbar-row-main">
+        <label class="search" for="searchInput">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+          <input id="searchInput" type="search" placeholder="搜索：遵义 / 土地法 / 两个务必 / 中国式现代化" autocomplete="off" spellcheck="false">
+          <kbd>/</kbd>
+        </label>
+
+        <div class="tool-actions">
+          <label class="chip-check"><input type="checkbox" id="hotOnly"><span>只看高频</span></label>
+          <label class="chip-check"><input type="checkbox" id="unmemOnly"><span>只看未背</span></label>
+          <button class="btn btn-ghost" id="toggleAll" type="button">全部收起</button>
+          <button class="btn btn-dark" id="reciteBtn" type="button">背诵模式</button>
+          <button class="btn btn-red" id="printBtn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6"></path><rect x="4" y="9" width="16" height="8" rx="2"></rect><path d="M7 15h10v6H7z"></path></svg>
+            打印 / PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="toolbar-row toolbar-row-filter">
+        <div class="filter-set" id="periodFilter" aria-label="按历史时期筛选"></div>
+        <span class="filter-divider" aria-hidden="true"></span>
+        <div class="filter-set" id="typeFilter" aria-label="按类型筛选"></div>
+
+        <div class="progress-box">
+          <div class="progress-num"><b id="progressDone">0</b><span id="progressTotal">/ 0</span></div>
+          <div class="progress-text">
+            <span>背诵进度</span>
+            <i class="progress-track"><i id="progressBar"></i></i>
+          </div>
+          <button class="link-btn" id="resetProgress" type="button">重置</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="overview" aria-labelledby="overviewTitle">
+      <div class="overview-head">
+        <div>
+          <p class="eyebrow">OVERVIEW</p>
+          <h2 id="overviewTitle">先看全局，再走时间线</h2>
+        </div>
+        <p>点击任一时期，直接跳到对应时间轴。每个节点都可勾选“已背”，进度自动保存在本机。</p>
+      </div>
+      <div class="period-grid" id="periodGrid"></div>
+    </section>
+
+    <div id="timelineWrap" class="timeline-wrap" aria-live="polite"></div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <b>没有找到匹配的节点</b>
+      <p>试试缩短关键词，或取消“只看高频 / 只看未背”筛选。</p>
+      <button class="btn btn-ghost" id="clearFilters" type="button">清空筛选</button>
+    </div>
+
+    <section class="recite" id="recite" aria-labelledby="reciteTitle">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">QUICK RECITE</p>
+          <h2 id="reciteTitle">考前速记 · 把散点连成网</h2>
+        </div>
+        <p>时间轴负责“纵向串线”，下面的专题负责“横向对比”。先背框架，再填细节。</p>
+      </div>
+
+      <div class="theory-block">
+        <div class="block-title">
+          <h3>三次理论飞跃</h3>
+          <span>马克思主义中国化时代化</span>
+        </div>
+        <div class="theory-grid" id="theoryGrid"></div>
+      </div>
+
+      <div class="numbers-block">
+        <div class="block-title">
+          <h3>数字速记</h3>
+          <span>考场上最容易被“数字”卡住</span>
+        </div>
+        <div class="numbers-grid" id="numbersGrid"></div>
+      </div>
+
+      <div class="study-grid">
+        <article class="panel panel-mnemonic">
+          <div class="panel-head">
+            <h3>会议口诀</h3>
+            <span>按时间顺序念三遍</span>
+          </div>
+          <div class="mnemonic" id="mnemonic"></div>
+          <p class="panel-note">口诀只负责“顺序 + 关键词”，正式作答时仍要写全称和完整表述。</p>
+        </article>
+
+        <article class="panel panel-confusion">
+          <div class="panel-head">
+            <h3>易混时间点</h3>
+            <span>同一年的多件事，重点区分</span>
+          </div>
+          <div class="confusion-list" id="confusionList"></div>
+        </article>
+      </div>
+
+      <div class="tables" id="tables"></div>
+
+      <div class="golden-block">
+        <div class="block-title">
+          <h3>必背金句</h3>
+          <span>口号 / 理论 / 文件一一对应</span>
+        </div>
+        <div class="golden-grid" id="goldenGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <b>考研政治 · 百年时间轴背诵图谱</b>
+        <p>整理口径：以《中国共产党简史》、党的二十大及二十届历次全会精神为依据；2026 年时政截至 11 月。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.gov.cn/zhengce/202510/content_7045626.htm" target="_blank" rel="noopener">二十届四中全会</a>
+        <a href="https://cpc.people.com.cn/BIG5/n1/2026/0313/c64387-40681088.html" target="_blank" rel="noopener">“十五五”规划纲要</a>
+        <a href="https://epaper.gmw.cn/gmrb/html/content/202610/30/content_28659.html" target="_blank" rel="noopener">二十届五中全会公报</a>
+      </div>
+      <p class="footer-note">时间轴用于建立知识框架；具体表述以最新考试大纲和权威文件为准。</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"></path></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+/* 考研政治 · 百年时间轴背诵图谱
+   数据口径：史纲、毛中特、习近平新时代中国特色社会主义思想
+   时间截至：2026年11月（含党的二十届五中全会）
+*/
+
+const PERIODS = [
+  {
+    key: 'old',
+    index: '01',
+    name: '旧民主主义革命',
+    range: '1840—1919',
+    color: '#7d6b58',
+    intro: '列强侵略与救亡图存。农民阶级、地主阶级洋务派、资产阶级维新派与革命派先后登场，但都没有改变半殖民地半封建的社会性质。',
+    keywords: ['鸦片战争', '洋务运动', '辛亥革命']
+  },
+  {
+    key: 'new',
+    index: '02',
+    name: '新民主主义革命',
+    range: '1919—1949',
+    color: '#a8322a',
+    intro: '无产阶级领导，马克思主义中国化实现第一次历史性飞跃。农村包围城市、武装夺取政权，完成民族独立、人民解放。',
+    keywords: ['五四运动', '遵义会议', '中共七大']
+  },
+  {
+    key: 'socialist',
+    index: '03',
+    name: '社会主义革命和建设',
+    range: '1949—1978',
+    color: '#b9772b',
+    intro: '从新民主主义向社会主义过渡，社会主义制度基本建立；开始独立探索社会主义建设道路，既取得巨大成就，也经历严重曲折。',
+    keywords: ['三大改造', '中共八大', '两弹一星']
+  },
+  {
+    key: 'reform',
+    index: '04',
+    name: '改革开放和社会主义现代化建设',
+    range: '1978—2012',
+    color: '#35706a',
+    intro: '十一届三中全会实现伟大转折。中国特色社会主义开创、坚持、发展，形成中国特色社会主义理论体系。',
+    keywords: ['十一届三中全会', '南方谈话', '加入WTO']
+  },
+  {
+    key: 'era',
+    index: '05',
+    name: '中国特色社会主义新时代',
+    range: '2012—',
+    color: '#8a3b52',
+    intro: '习近平新时代中国特色社会主义思想确立为指导思想。全面建成小康社会，迈上全面建设社会主义现代化国家新征程，以中国式现代化全面推进中华民族伟大复兴。',
+    keywords: ['新时代', '中国式现代化', '强国建设']
+  }
+];
+
+const TYPES = {
+  '会议': { color: '#a8322a' },
+  '事件': { color: '#3d6b8c' },
+  '文献': { color: '#a67c2e' },
+  '口号': { color: '#7a4b7c' }
+};
+
+const TIMELINE = [
+  /* ========== 01 旧民主主义革命 ========== */
+  {
+    id: '1840-lake',
+    date: '1840年6月', year: '1840', md: '6月', period: 'old', types: ['事件'], hot: true,
+    title: '鸦片战争', place: '广东—长江口',
+    event: '英国以虎门销烟为借口发动鸦片战争，清政府战败，被迫签订《南京条约》。中国开始沦为半殖民地半封建社会。',
+    docs: '《南京条约》（1842）',
+    meaning: '中国近代史的开端。社会主要矛盾变为帝国主义与中华民族、封建主义与人民大众的矛盾；近代中国两大历史任务是民族独立、人民解放和国家富强、人民幸福。',
+    memo: '1840，近代史开端；两对矛盾、两大任务。'
+  },
+  {
+    id: '1842-nanjing',
+    date: '1842年8月', year: '1842', md: '8月', period: 'old', types: ['事件', '文献'], hot: true,
+    title: '《南京条约》签订', place: '南京',
+    event: '中国近代史上第一个不平等条约。割香港岛，赔款2100万银元，开放广州、厦门、福州、宁波、上海五处为通商口岸，协定关税。',
+    docs: '《南京条约》',
+    meaning: '中国开始沦为半殖民地半封建社会；领土、关税、司法等主权遭到破坏；中国被卷入资本主义世界市场。',
+    memo: '第一个不平等条约：割香港岛、五口通商、协定关税。'
+  },
+  {
+    id: '1842-haiguo',
+    date: '1842年', year: '1842', md: '', period: 'old', types: ['文献', '口号'],
+    title: '魏源《海国图志》', place: '扬州',
+    event: '魏源编成《海国图志》，系统介绍世界历史地理，提出学习西方长技以抵御侵略。',
+    quote: '师夷长技以制夷',
+    docs: '《海国图志》',
+    meaning: '近代中国“睁眼看世界”的代表作；开启向西方学习的新思潮，但尚未触及封建制度本身。',
+    memo: '魏源：师夷长技以制夷。'
+  },
+  {
+    id: '1851-taiping',
+    date: '1851年1月', year: '1851', md: '1月', period: 'old', types: ['事件'], hot: false,
+    title: '太平天国运动', place: '广西金田—天京',
+    event: '洪秀全领导金田起义，1853年定都天京。颁布《天朝田亩制度》，后期洪仁玕提出《资政新篇》。',
+    quote: '有田同耕，有饭同食，有衣同穿，有钱同使',
+    docs: '《天朝田亩制度》《资政新篇》',
+    meaning: '中国旧式农民战争的最高峰，沉重打击封建统治和外国侵略势力；农民阶级不是先进生产力的代表，不能领导中国革命胜利。',
+    memo: '农民阶级的极限：天朝田亩制度（空想）+ 资政新篇（未行）。'
+  },
+  {
+    id: '1856-opium2',
+    date: '1856年10月', year: '1856', md: '10月', period: 'old', types: ['事件'],
+    title: '第二次鸦片战争', place: '广州—天津—北京',
+    event: '英法联军发动第二次鸦片战争，1860年攻入北京、火烧圆明园。',
+    docs: '《天津条约》《北京条约》',
+    meaning: '中国半殖民地化程度进一步加深；外国侵略势力由沿海深入内地；清政府开始被列强控制。',
+    memo: '1856—1860，半殖民地化进一步加深。'
+  },
+  {
+    id: '1861-yangwu',
+    date: '1861年', year: '1861', md: '', period: 'old', types: ['事件', '口号'], hot: true,
+    title: '洋务运动兴起', place: '北京—地方',
+    event: '洋务派以“自强”“求富”为口号，创办军事工业、民用工业，建立新式海军，兴办新式学堂，派遣留学生。',
+    quote: '自强、求富；中体西用',
+    meaning: '中国近代化的开端；学习西方器物技术，但不触动封建制度。甲午战败标志洋务运动破产。',
+    memo: '地主阶级洋务派：中体西用，近代化开端，甲午破产。'
+  },
+  {
+    id: '1894-jiawu',
+    date: '1894年7月', year: '1894', md: '7月', period: 'old', types: ['事件'], hot: true,
+    title: '甲午中日战争', place: '朝鲜—黄海—威海',
+    event: '日本发动甲午中日战争，北洋舰队覆灭。1895年清政府被迫签订《马关条约》。',
+    docs: '《马关条约》',
+    meaning: '民族危机空前加深；洋务运动破产；刺激维新变法与资产阶级革命运动兴起。',
+    memo: '甲午—马关：割台湾，民族危机空前加深。'
+  },
+  {
+    id: '1895-maguan',
+    date: '1895年4月', year: '1895', md: '4月', period: 'old', types: ['事件', '文献'],
+    title: '《马关条约》签订', place: '日本马关',
+    event: '割辽东半岛、台湾全岛及所有附属各岛屿、澎湖列岛；赔款2亿两白银；开放沙市、重庆、苏州、杭州；允许日本在通商口岸开设工厂。',
+    docs: '《马关条约》',
+    meaning: '列强对华侵略由以商品输出为主转向以资本输出为主；中国半殖民地化程度大大加深。',
+    memo: '马关：割台、赔2亿、设厂——资本输出。'
+  },
+  {
+    id: '1898-wuxu',
+    date: '1898年6月', year: '1898', md: '6月', period: 'old', types: ['事件', '口号'], hot: true,
+    title: '戊戌变法', place: '北京',
+    event: '光绪帝颁布“明定国是”诏书，推行百日维新；9月慈禧太后发动政变，变法失败。',
+    quote: '变法图强、君主立宪',
+    docs: '《新学伪经考》《孔子改制考》《天演论》',
+    meaning: '资产阶级维新派试图通过改良道路救亡图存，失败证明改良道路在中国走不通；在思想文化上起到重要启蒙作用。',
+    memo: '维新派：君主立宪，百日而败，思想启蒙。'
+  },
+  {
+    id: '1900-boxer',
+    date: '1900年6月', year: '1900', md: '6月', period: 'old', types: ['事件'],
+    title: '义和团运动与八国联军侵华', place: '华北—北京',
+    event: '义和团打出“扶清灭洋”旗号，八国联军侵华。1901年清政府被迫签订《辛丑条约》。',
+    quote: '扶清灭洋',
+    docs: '《辛丑条约》',
+    meaning: '义和团运动是农民阶级反帝爱国的英勇斗争，但存在盲目排外和迷信落后的一面；中国完全沦为半殖民地半封建社会。',
+    memo: '1900—1901，完全沦为半殖民地半封建社会。'
+  },
+  {
+    id: '1901-xinchou',
+    date: '1901年9月', year: '1901', md: '9月', period: 'old', types: ['事件', '文献'], hot: true,
+    title: '《辛丑条约》签订', place: '北京',
+    event: '赔款4.5亿两白银，分39年还清；划定北京东交民巷为使馆界；拆毁大沽炮台，允许列强驻兵；禁止中国人民参加反帝活动。',
+    docs: '《辛丑条约》',
+    meaning: '中国完全沦为半殖民地半封建社会；清政府成为“洋人的朝廷”，沦为列强统治中国的工具。',
+    memo: '辛丑：4.5亿两、使馆界、禁止反帝。'
+  },
+  {
+    id: '1905-tongmenghui',
+    date: '1905年8月', year: '1905', md: '8月', period: 'old', types: ['事件', '口号'], hot: true,
+    title: '中国同盟会成立', place: '日本东京',
+    event: '孙中山联合兴中会、华兴会、光复会等成立中国同盟会，这是中国第一个全国性的资产阶级革命政党。',
+    quote: '驱除鞑虏，恢复中华，创立民国，平均地权',
+    docs: '《民报》发刊词',
+    meaning: '孙中山将同盟会纲领概括为民族、民权、民生三大主义；三民主义成为辛亥革命的指导思想。',
+    memo: '同盟会：三民主义（民族、民权、民生）。'
+  },
+  {
+    id: '1911-xinhai',
+    date: '1911年10月10日', year: '1911', md: '10.10', period: 'old', types: ['事件'], hot: true,
+    title: '辛亥革命', place: '武昌—全国',
+    event: '武昌起义爆发，各省纷纷响应。1912年2月清帝退位，结束延续两千多年的君主专制制度。',
+    quote: '振兴中华',
+    meaning: '推翻清王朝统治，建立中华民国，使民主共和观念深入人心；但没有改变中国半殖民地半封建的社会性质和人民的悲惨命运，革命果实被袁世凯窃取。',
+    memo: '辛亥革命：推翻帝制，未改变社会性质。'
+  },
+  {
+    id: '1912-republic',
+    date: '1912年1月', year: '1912', md: '1月', period: 'old', types: ['事件', '文献'], hot: true,
+    title: '中华民国成立', place: '南京',
+    event: '孙中山就任中华民国临时大总统，定都南京；颁布《中华民国临时约法》；2月清帝退位。',
+    docs: '《中华民国临时约法》',
+    meaning: '中国历史上第一部具有资产阶级共和国宪法性质的重要文件；确认主权在民、三权分立，具有反封建专制的进步意义。',
+    memo: '1912：民国成立 + 临时约法 + 清帝退位。'
+  },
+
+  /* ========== 02 新民主主义革命 ========== */
+  {
+    id: '1915-newculture',
+    date: '1915年9月', year: '1915', md: '9月', period: 'new', types: ['事件', '口号'], hot: true,
+    title: '新文化运动', place: '上海—北京',
+    event: '陈独秀创办《青年杂志》（后改名《新青年》），提倡民主与科学，反对封建礼教；十月革命后开始传播马克思主义。',
+    quote: '民主、科学',
+    docs: '《青年杂志》《新青年》《庶民的胜利》《布尔什维主义的胜利》',
+    meaning: '中国历史上一次空前的思想解放运动；为五四运动作了思想准备，为马克思主义在中国的传播创造了条件。',
+    memo: '新文化：民主与科学，思想解放，马克思主义传播。'
+  },
+  {
+    id: '1917-october',
+    date: '1917年11月', year: '1917', md: '11月', period: 'new', types: ['事件'], hot: false,
+    title: '俄国十月革命', place: '俄国',
+    event: '俄国十月革命胜利，建立世界上第一个社会主义国家。',
+    quote: '十月革命一声炮响，给我们送来了马克思列宁主义',
+    meaning: '马克思主义开始在中国先进分子中传播；中国革命有了新的理论武器和国际范例。',
+    memo: '十月革命：马克思主义传播的新起点。'
+  },
+  {
+    id: '1919-mayfourth',
+    date: '1919年5月4日', year: '1919', md: '5.4', period: 'new', types: ['事件', '口号'], hot: true,
+    title: '五四运动', place: '北京—上海',
+    event: '北京学生游行示威，反对巴黎和会牺牲中国主权；工人阶级登上政治舞台，运动中心由北京转到上海。',
+    quote: '外争主权，内除国贼；彻底地不妥协地反帝反封建',
+    meaning: '新民主主义革命的开端；促进了马克思主义与中国工人运动的结合，为中国共产党的成立作了思想上干部上的准备。',
+    memo: '五四：新民主主义革命开端，工人阶级登上舞台。'
+  },
+  {
+    id: '1921-congress1',
+    date: '1921年7月23日', year: '1921', md: '7.23', period: 'new', types: ['会议', '事件'], hot: true,
+    title: '中国共产党第一次全国代表大会', place: '上海 → 嘉兴南湖',
+    event: '宣告中国共产党成立。通过党的第一个纲领和第一个决议，确定党的名称为“中国共产党”，奋斗目标是以无产阶级革命军队推翻资产阶级，建立无产阶级专政，消灭私有制。',
+    docs: '《中国共产党第一个纲领》《中国共产党第一个决议》',
+    meaning: '中国产生了共产党，这是开天辟地的大事变；中国革命面貌焕然一新；自从有了中国共产党，中国革命有了坚强的领导核心。',
+    memo: '一大：建党，开天辟地，面貌焕然一新。'
+  },
+  {
+    id: '1922-congress2',
+    date: '1922年7月16日', year: '1922', md: '7.16', period: 'new', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第二次全国代表大会', place: '上海',
+    event: '第一次提出彻底的反帝反封建的民主革命纲领，制定党的最低纲领和最高纲领。',
+    quote: '打倒军阀，推翻国际帝国主义的压迫，统一中国为真正的民主共和国',
+    docs: '《中国共产党第二次全国代表大会宣言》',
+    meaning: '最低纲领是反帝反封建的民主革命纲领；最高纲领是实现共产主义；为中国革命指明了方向。',
+    memo: '二大：第一次提出反帝反封建民主革命纲领。'
+  },
+  {
+    id: '1923-congress3',
+    date: '1923年6月12日', year: '1923', md: '6.12', period: 'new', types: ['会议'], hot: true,
+    title: '中国共产党第三次全国代表大会', place: '广州',
+    event: '决定共产党员以个人身份加入国民党，建立革命统一战线。',
+    meaning: '促进第一次国共合作；为国民革命和大革命高潮作了准备。',
+    memo: '三大：国共合作，党内合作。'
+  },
+  {
+    id: '1924-kmt1',
+    date: '1924年1月20日', year: '1924', md: '1.20', period: 'new', types: ['会议', '口号'], hot: true,
+    title: '中国国民党第一次全国代表大会', place: '广州',
+    event: '孙中山改组国民党，重新解释三民主义，确立联俄、联共、扶助农工三大政策。',
+    quote: '新三民主义',
+    docs: '《中国国民党第一次全国代表大会宣言》',
+    meaning: '第一次国共合作正式形成；新三民主义成为国共合作的政治基础；大革命高潮到来。',
+    memo: '国民党一大：新三民主义 + 三大政策，合作正式形成。'
+  },
+  {
+    id: '1925-congress4',
+    date: '1925年1月', year: '1925', md: '1月', period: 'new', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第四次全国代表大会', place: '上海',
+    event: '明确提出无产阶级在民主革命中的领导权和工农联盟问题，决定在全国范围内建立和发展党的组织。',
+    quote: '无产阶级领导权、工农联盟',
+    meaning: '对民主革命领导权问题认识的重要发展；为大革命高潮作了理论上和组织上的准备。',
+    memo: '四大：无产阶级领导权 + 工农联盟。'
+  },
+  {
+    id: '1925-may30',
+    date: '1925年5月', year: '1925', md: '5月', period: 'new', types: ['事件'],
+    title: '五卅运动', place: '上海—全国',
+    event: '上海工人、学生举行反帝示威，遭租界当局镇压，全国掀起反帝浪潮。',
+    meaning: '大革命高潮的重要标志；中国工人阶级在运动中显示出先锋作用。',
+    memo: '五卅：大革命高潮。'
+  },
+  {
+    id: '1926-northern',
+    date: '1926年7月', year: '1926', md: '7月', period: 'new', types: ['事件', '口号'],
+    title: '北伐战争', place: '广东—长江流域',
+    event: '国民革命军出师北伐，主要打击吴佩孚、孙传芳、张作霖等北洋军阀势力。',
+    quote: '打倒列强，除军阀',
+    meaning: '基本推翻北洋军阀统治；大革命向全国发展。',
+    memo: '北伐：打倒列强除军阀。'
+  },
+  {
+    id: '1927-failure',
+    date: '1927年4月—7月', year: '1927', md: '4—7月', period: 'new', types: ['事件'], hot: true,
+    title: '大革命失败', place: '上海—武汉',
+    event: '蒋介石发动四一二反革命政变，汪精卫发动七一五反革命政变，第一次国共合作破裂。',
+    meaning: '大革命失败；中国共产党开始独立领导武装斗争，探索中国革命新道路。',
+    memo: '1927：大革命失败，独立领导武装斗争。'
+  },
+  {
+    id: '1927-nanchang',
+    date: '1927年8月1日', year: '1927', md: '8.1', period: 'new', types: ['事件'], hot: true,
+    title: '南昌起义', place: '南昌',
+    event: '周恩来、贺龙、叶挺、朱德、刘伯承等领导南昌起义。',
+    meaning: '打响武装反抗国民党反动派的第一枪；是中国共产党独立领导革命战争、创建人民军队和武装夺取政权的开端。',
+    memo: '八一南昌：第一枪，建军开端。'
+  },
+  {
+    id: '1927-aug7',
+    date: '1927年8月7日', year: '1927', md: '8.7', period: 'new', types: ['会议', '口号'], hot: true,
+    title: '八七会议', place: '汉口',
+    event: '清算陈独秀右倾机会主义错误，确定实行土地革命和武装反抗国民党反动派的总方针。',
+    quote: '枪杆子里面出政权',
+    meaning: '在中国革命危急关头挽救了党；是由大革命失败到土地革命战争兴起的历史性转变。',
+    memo: '八七：枪杆子里面出政权；土地革命 + 武装反抗。'
+  },
+  {
+    id: '1927-autumn',
+    date: '1927年9月9日', year: '1927', md: '9.9', period: 'new', types: ['事件', '口号'], hot: true,
+    title: '秋收起义与三湾改编', place: '湘赣边界—三湾',
+    event: '毛泽东领导湘赣边界秋收起义，第一次打出“工农革命军”旗帜；文家市决策转向农村；三湾改编将支部建在连上。',
+    quote: '支部建在连上',
+    meaning: '从进攻大城市转向农村进军；三湾改编确立了党对军队的绝对领导，是建设新型人民军队的重要开端。',
+    memo: '秋收：转兵农村；三湾改编，支部建在连上。'
+  },
+  {
+    id: '1927-jinggang',
+    date: '1927年10月', year: '1927', md: '10月', period: 'new', types: ['事件', '口号'], hot: true,
+    title: '井冈山革命根据地', place: '江西井冈山',
+    event: '毛泽东率部到达井冈山，创建中国第一个农村革命根据地；1928年4月朱德、毛泽东会师。',
+    quote: '工农武装割据',
+    meaning: '开辟了农村包围城市、武装夺取政权的中国革命新道路；是马克思主义基本原理同中国革命具体实际相结合的典范。',
+    memo: '井冈山：第一个农村根据地，工农武装割据。'
+  },
+  {
+    id: '1928-congress6',
+    date: '1928年6月18日', year: '1928', md: '6.18', period: 'new', types: ['会议'],
+    title: '中国共产党第六次全国代表大会', place: '苏联莫斯科',
+    event: '党的历史上唯一一次在国外召开的全国代表大会。分析中国革命性质仍是资产阶级民主革命，革命形势处于低潮。',
+    meaning: '基本上正确回答了中国革命的性质、动力、前途等问题；对革命恢复和发展起了积极作用。',
+    memo: '六大：唯一在国外召开，革命性质与低潮。'
+  },
+  {
+    id: '1928-landlaw',
+    date: '1928年12月', year: '1928', md: '12月', period: 'new', types: ['文献'],
+    title: '《井冈山土地法》', place: '井冈山',
+    event: '颁布中国历史上第一部土地法，规定没收一切土地归苏维埃政府所有。',
+    docs: '《井冈山土地法》',
+    meaning: '土地革命初期的重要法规；1929年《兴国土地法》将“没收一切土地”改为“没收一切公共土地及地主阶级的土地”。',
+    memo: '第一部土地法：井冈山；兴国改正为没收地主土地。'
+  },
+  {
+    id: '1929-gutian',
+    date: '1929年12月28日', year: '1929', md: '12.28', period: 'new', types: ['会议', '文献'], hot: true,
+    title: '古田会议', place: '福建上杭古田',
+    event: '通过《古田会议决议》，确立思想建党、政治建军原则。',
+    quote: '思想建党、政治建军',
+    docs: '《关于纠正党内的错误思想》',
+    meaning: '解决了如何把农民占多数的党组织建设成为无产阶级政党、如何建设新型人民军队的根本问题。',
+    memo: '古田：思想建党、政治建军。'
+  },
+  {
+    id: '1930-star',
+    date: '1930年1月', year: '1930', md: '1月', period: 'new', types: ['文献', '口号'], hot: true,
+    title: '《星星之火，可以燎原》', place: '闽西',
+    event: '毛泽东写信批评党内悲观思想，系统阐述农村包围城市、武装夺取政权的道路。',
+    quote: '星星之火，可以燎原',
+    docs: '《星星之火，可以燎原》',
+    meaning: '标志农村包围城市、武装夺取政权道路理论基本形成；是马克思主义中国化的重要成果。',
+    memo: '星星之火：农村包围城市道路基本形成。'
+  },
+  {
+    id: '1931-918',
+    date: '1931年9月18日', year: '1931', md: '9.18', period: 'new', types: ['事件'], hot: true,
+    title: '九一八事变', place: '沈阳',
+    event: '日军进攻沈阳，东北三省沦陷；中国人民局部抗战开始。',
+    meaning: '中日民族矛盾逐渐上升；抗日救亡运动兴起。',
+    memo: '九一八：局部抗战开始。'
+  },
+  {
+    id: '1931-soviet',
+    date: '1931年11月', year: '1931', md: '11月', period: 'new', types: ['事件', '文献'],
+    title: '中华苏维埃共和国成立', place: '江西瑞金',
+    event: '中华苏维埃第一次全国代表大会召开，成立中华苏维埃共和国临时中央政府，毛泽东任主席。',
+    docs: '《中华苏维埃共和国宪法大纲》',
+    meaning: '中国共产党建立全国性革命政权的尝试；为革命根据地建设积累经验。',
+    memo: '瑞金：中华苏维埃共和国，毛泽东主席。'
+  },
+  {
+    id: '1934-longmarch',
+    date: '1934年10月', year: '1934', md: '10月', period: 'new', types: ['事件'], hot: true,
+    title: '长征开始', place: '江西于都',
+    event: '第五次反“围剿”失败后，中央红军从江西于都出发开始长征；1936年10月三大主力红军会师。',
+    meaning: '实现了中国革命中心由南方到北方的战略转移；保存了党和红军的骨干，铸就了伟大长征精神。',
+    memo: '1934.10 长征开始；1936.10 三大主力会师。'
+  },
+  {
+    id: '1935-zunyi',
+    date: '1935年1月15日', year: '1935', md: '1.15', period: 'new', types: ['会议'], hot: true,
+    title: '遵义会议', place: '贵州遵义',
+    event: '集中解决当时最紧迫的军事和组织问题，事实上确立毛泽东在党中央和红军的领导地位。',
+    meaning: '党的历史上一个生死攸关的转折点；标志中国共产党在政治上开始走向成熟；是党第一次独立自主运用马克思主义基本原理解决自己的路线、方针和政策问题。',
+    memo: '遵义：生死攸关转折点，确立毛泽东领导地位。'
+  },
+  {
+    id: '1935-129',
+    date: '1935年12月9日', year: '1935', md: '12.9', period: 'new', types: ['事件'],
+    title: '一二·九运动', place: '北平',
+    event: '北平学生举行抗日救亡游行示威，反对华北自治。',
+    meaning: '促进抗日民族统一战线的形成；掀起抗日救亡运动新高潮。',
+    memo: '一二九：抗日救亡新高潮。'
+  },
+  {
+    id: '1935-wayaobao',
+    date: '1935年12月17日', year: '1935', md: '12.17', period: 'new', types: ['会议', '口号'], hot: true,
+    title: '瓦窑堡会议', place: '陕北瓦窑堡',
+    event: '确定建立抗日民族统一战线的策略，批判“左”倾关门主义。',
+    quote: '抗日民族统一战线',
+    docs: '《论反对日本帝国主义的策略》',
+    meaning: '解决了党的政治路线问题；为迎接全民族抗战作了政治上、理论上和政策上的准备。',
+    memo: '瓦窑堡：抗日民族统一战线策略。'
+  },
+  {
+    id: '1936-xian',
+    date: '1936年12月12日', year: '1936', md: '12.12', period: 'new', types: ['事件'], hot: true,
+    title: '西安事变', place: '西安',
+    event: '张学良、杨虎城扣留蒋介石，逼蒋抗日；中国共产党主张和平解决。',
+    meaning: '十年内战基本结束；抗日民族统一战线初步形成。',
+    memo: '西安事变：十年内战基本结束，统战初步形成。'
+  },
+  {
+    id: '1937-77',
+    date: '1937年7月7日', year: '1937', md: '7.7', period: 'new', types: ['事件'], hot: true,
+    title: '七七事变', place: '北平卢沟桥',
+    event: '日军进攻卢沟桥，中国守军奋起抵抗，全民族抗战开始。',
+    meaning: '中国全民族抗战的起点；中华民族到了最危险的时候。',
+    memo: '七七：全民族抗战开始。'
+  },
+  {
+    id: '1937-luochuan',
+    date: '1937年8月22日', year: '1937', md: '8.22', period: 'new', types: ['会议', '口号'], hot: true,
+    title: '洛川会议', place: '陕北洛川',
+    event: '通过《抗日救国十大纲领》，确定全面抗战路线，决定开辟敌后战场。',
+    quote: '全面抗战路线',
+    docs: '《抗日救国十大纲领》',
+    meaning: '与国民党的片面抗战路线相区别；坚持无产阶级在统一战线中的领导权。',
+    memo: '洛川：全面抗战路线，敌后战场。'
+  },
+  {
+    id: '1937-pingxing',
+    date: '1937年9月', year: '1937', md: '9月', period: 'new', types: ['事件'],
+    title: '平型关大捷', place: '山西平型关',
+    event: '八路军第一一五师取得平型关大捷。',
+    meaning: '全民族抗战以来中国军队主动出击日军的首次大捷；打破了日军不可战胜的神话。',
+    memo: '平型关：首次大捷，打破不可战胜神话。'
+  },
+  {
+    id: '1938-persist',
+    date: '1938年5月', year: '1938', md: '5月', period: 'new', types: ['文献', '口号'], hot: true,
+    title: '《论持久战》', place: '延安',
+    event: '毛泽东发表《论持久战》，驳斥“亡国论”和“速胜论”，科学预测抗日战争将经过战略防御、战略相持、战略反攻三个阶段。',
+    quote: '兵民是胜利之本',
+    docs: '《论持久战》',
+    meaning: '科学阐明抗日战争的发展规律；坚定了全民族抗战的信心；是马克思主义军事理论的经典之作。',
+    memo: '持久战：三阶段，兵民是胜利之本。'
+  },
+  {
+    id: '1938-6th',
+    date: '1938年9月29日', year: '1938', md: '9.29', period: 'new', types: ['会议', '口号'], hot: true,
+    title: '中共六届六中全会', place: '延安',
+    event: '毛泽东在会上提出“马克思主义中国化”的命题。',
+    quote: '马克思主义中国化',
+    meaning: '第一次明确提出马克思主义中国化；推动全党形成理论自觉，对毛泽东思想发展具有重要意义。',
+    memo: '六届六中：第一次提出马克思主义中国化。'
+  },
+  {
+    id: '1940-newdemocracy',
+    date: '1940年1月', year: '1940', md: '1月', period: 'new', types: ['文献', '口号'], hot: true,
+    title: '《新民主主义论》', place: '延安',
+    event: '毛泽东系统阐述新民主主义革命理论，提出中国革命分两步走。',
+    quote: '新民主主义革命',
+    docs: '《新民主主义论》《〈共产党人〉发刊词》《中国革命和中国共产党》',
+    meaning: '标志新民主主义革命理论成熟；明确新民主主义革命的性质、动力、领导力量、前途和纲领。',
+    memo: '《新民主主义论》：理论成熟，革命分两步走。'
+  },
+  {
+    id: '1945-resolution1',
+    date: '1945年4月20日', year: '1945', md: '4.20', period: 'new', types: ['会议', '文献'], hot: false,
+    title: '中共六届七中全会', place: '延安',
+    event: '通过《关于若干历史问题的决议》。',
+    docs: '《关于若干历史问题的决议》',
+    meaning: '党的第一个历史决议；统一了全党思想，为中共七大召开作了准备。',
+    memo: '第一个历史决议：1945年六届七中全会。'
+  },
+  {
+    id: '1945-congress7',
+    date: '1945年4月23日', year: '1945', md: '4.23', period: 'new', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第七次全国代表大会', place: '延安',
+    event: '确立毛泽东思想为党的指导思想并写入党章；制定党的政治路线；概括党的三大优良作风。',
+    quote: '毛泽东思想；理论联系实际、密切联系群众、批评与自我批评',
+    docs: '《论联合政府》',
+    meaning: '是一次团结的大会、胜利的大会；为抗日战争胜利和新民主主义革命胜利作了重要准备。',
+    memo: '七大：毛泽东思想写入党章；三大作风。'
+  },
+  {
+    id: '1945-victory',
+    date: '1945年8月15日', year: '1945', md: '8.15', period: 'new', types: ['事件'], hot: true,
+    title: '抗日战争胜利', place: '全国',
+    event: '日本宣布无条件投降；9月2日签署投降书；9月3日被确定为中国人民抗日战争胜利纪念日。',
+    meaning: '近代以来中国人民反抗外敌入侵第一次取得完全胜利的民族解放战争；是世界反法西斯战争的重要组成部分；为中华民族伟大复兴开辟了道路。',
+    memo: '1945：抗战胜利，近代以来第一次完全胜利。'
+  },
+  {
+    id: '1945-chongqing',
+    date: '1945年8月', year: '1945', md: '8月', period: 'new', types: ['事件', '文献'],
+    title: '重庆谈判', place: '重庆',
+    event: '毛泽东赴重庆同国民党谈判，10月10日签署《政府与中共代表会谈纪要》（双十协定）。',
+    docs: '《双十协定》',
+    meaning: '中国共产党争取和平民主的重大行动；揭露了蒋介石假和平、真内战的面目。',
+    memo: '重庆谈判：双十协定。'
+  },
+  {
+    id: '1946-civilwar',
+    date: '1946年6月', year: '1946', md: '6月', period: 'new', types: ['事件'],
+    title: '全面内战爆发', place: '中原—全国',
+    event: '国民党军队大举进攻中原解放区，全面内战爆发。',
+    meaning: '人民解放战争开始；中国共产党领导人民以革命战争反对反革命战争。',
+    memo: '1946.06：全面内战爆发。'
+  },
+  {
+    id: '1947-dabieshan',
+    date: '1947年6月', year: '1947', md: '6月', period: 'new', types: ['事件'], hot: true,
+    title: '刘邓大军挺进大别山', place: '鲁西南—大别山',
+    event: '刘伯承、邓小平率晋冀鲁豫野战军主力挺进大别山。',
+    meaning: '人民解放军由战略防御转入战略进攻；解放战争达到一个新的转折点。',
+    memo: '1947：刘邓挺进大别山，战略进攻。'
+  },
+  {
+    id: '1947-landoutline',
+    date: '1947年10月', year: '1947', md: '10月', period: 'new', types: ['文献', '口号'],
+    title: '《中国土地法大纲》', place: '解放区',
+    event: '颁布《中国土地法大纲》，废除封建性及半封建性剥削的土地制度，实行耕者有其田。',
+    quote: '耕者有其田',
+    docs: '《中国土地法大纲》',
+    meaning: '解放区土地改革运动推向深入；为解放战争胜利提供了深厚的群众基础。',
+    memo: '1947：耕者有其田。'
+  },
+  {
+    id: '1948-campaigns',
+    date: '1948年9月', year: '1948', md: '9月', period: 'new', types: ['事件'], hot: true,
+    title: '三大战役', place: '东北—华东—华北',
+    event: '辽沈、淮海、平津三大战役，至1949年1月结束。',
+    meaning: '基本消灭国民党军队主力；为解放全中国奠定了坚实基础。',
+    memo: '三大战役：辽沈、淮海、平津。'
+  },
+  {
+    id: '1949-2ndplenum',
+    date: '1949年3月5日', year: '1949', md: '3.5', period: 'new', types: ['会议', '口号'], hot: true,
+    title: '中共七届二中全会', place: '河北西柏坡',
+    event: '决定党的工作重心由乡村转移到城市；提出“两个务必”；提出“进京赶考”。',
+    quote: '务必使同志们继续地保持谦虚、谨慎、不骄、不躁的作风，务必使同志们继续地保持艰苦奋斗的作风',
+    meaning: '为新中国成立作了政治、思想和理论准备；标志着党的工作重心实现历史性转移。',
+    memo: '七届二中：重心转移 + 两个务必 + 赶考。'
+  },
+  {
+    id: '1949-crossriver',
+    date: '1949年4月21日', year: '1949', md: '4.21', period: 'new', types: ['事件'],
+    title: '渡江战役', place: '长江中下游',
+    event: '人民解放军百万雄师过大江，4月23日解放南京。',
+    quote: '宜将剩勇追穷寇，不可沽名学霸王',
+    meaning: '宣告国民党反动统治覆灭；为解放全中国继续进军。',
+    memo: '渡江：南京解放，国民党统治覆灭。'
+  },
+  {
+    id: '1949-cppcc',
+    date: '1949年9月21日', year: '1949', md: '9.21', period: 'new', types: ['会议', '文献'], hot: true,
+    title: '中国人民政治协商会议第一届全体会议', place: '北平',
+    event: '通过《中国人民政治协商会议共同纲领》，代行全国人民代表大会职权。',
+    docs: '《中国人民政治协商会议共同纲领》',
+    meaning: '《共同纲领》起临时宪法作用；为新中国成立作了直接准备。',
+    memo: '共同纲领：临时宪法。'
+  },
+  {
+    id: '1949-founding',
+    date: '1949年10月1日', year: '1949', md: '10.1', period: 'new', types: ['事件', '口号'], hot: true,
+    title: '中华人民共和国成立', place: '北京',
+    event: '开国大典举行，中华人民共和国中央人民政府成立。',
+    quote: '中国人民从此站起来了',
+    meaning: '新民主主义革命取得基本胜利；结束半殖民地半封建社会；中国历史进入新纪元。',
+    memo: '1949.10.1：站起来，新纪元。'
+  },
+
+  /* ========== 03 社会主义革命和建设 ========== */
+  {
+    id: '1950-landreform',
+    date: '1950年6月', year: '1950', md: '6月', period: 'socialist', types: ['事件', '文献'], hot: true,
+    title: '土地改革', place: '全国新解放区',
+    event: '颁布《中华人民共和国土地改革法》，废除地主阶级封建剥削的土地所有制，实行农民的土地所有制。',
+    docs: '《中华人民共和国土地改革法》',
+    meaning: '解放农村生产力，发展农业生产；为社会主义工业化准备了条件；1952年底土地改革基本完成。',
+    memo: '土改：农民土地所有制，1952年底完成。'
+  },
+  {
+    id: '1950-korea',
+    date: '1950年10月', year: '1950', md: '10月', period: 'socialist', types: ['事件', '口号'], hot: true,
+    title: '抗美援朝', place: '朝鲜半岛',
+    event: '中国人民志愿军入朝作战；1953年7月签订《朝鲜停战协定》。',
+    quote: '抗美援朝，保家卫国',
+    meaning: '打出了国威军威；捍卫了新中国安全；为国内经济建设赢得了相对稳定的和平环境。',
+    memo: '1950—1953：抗美援朝，保家卫国。'
+  },
+  {
+    id: '1951-tibet',
+    date: '1951年5月', year: '1951', md: '5月', period: 'socialist', types: ['事件', '文献'],
+    title: '西藏和平解放', place: '北京—拉萨',
+    event: '中央人民政府与西藏地方政府签订《关于和平解放西藏办法的协议》（十七条协议）。',
+    docs: '《中央人民政府和西藏地方政府关于和平解放西藏办法的协议》',
+    meaning: '祖国大陆获得统一；实现了西藏民族的历史性跨越；巩固了民族团结。',
+    memo: '1951：西藏和平解放，大陆统一。'
+  },
+  {
+    id: '1953-plan',
+    date: '1953年', year: '1953', md: '', period: 'socialist', types: ['事件', '口号'], hot: true,
+    title: '第一个五年计划与过渡时期总路线', place: '全国',
+    event: '开始实施第一个五年计划（1953—1957）；提出过渡时期总路线。',
+    quote: '一化三改',
+    docs: '《中华人民共和国发展国民经济的第一个五年计划》',
+    meaning: '社会主义工业化与社会主义改造同时并举；主体是逐步实现国家的社会主义工业化，两翼是对农业、手工业和资本主义工商业的社会主义改造。',
+    memo: '一化三改：工业化 + 三大改造。'
+  },
+  {
+    id: '1954-constitution',
+    date: '1954年9月', year: '1954', md: '9月', period: 'socialist', types: ['会议', '文献'], hot: true,
+    title: '第一届全国人民代表大会与第一部宪法', place: '北京',
+    event: '第一届全国人民代表大会召开，通过《中华人民共和国宪法》。',
+    docs: '《中华人民共和国宪法》',
+    meaning: '人民代表大会制度建立；这是中国第一部社会主义类型的宪法；为社会主义民主法制建设奠定基础。',
+    memo: '1954：一届人大 + 第一部宪法 + 人大制度。'
+  },
+  {
+    id: '1956-tenrelations',
+    date: '1956年4月', year: '1956', md: '4月', period: 'socialist', types: ['文献', '口号'], hot: true,
+    title: '《论十大关系》', place: '北京',
+    event: '毛泽东发表《论十大关系》，以苏联经验为鉴戒，探索适合中国情况的社会主义建设道路。',
+    quote: '以苏为鉴，独立自主地探索适合中国情况的社会主义建设道路',
+    docs: '《论十大关系》',
+    meaning: '标志中国共产党开始独立探索社会主义建设道路；提出马克思主义基本原理同中国具体实际“第二次结合”的任务。',
+    memo: '《论十大关系》：独立探索建设道路。'
+  },
+  {
+    id: '1956-congress8',
+    date: '1956年9月15日', year: '1956', md: '9.15', period: 'socialist', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第八次全国代表大会', place: '北京',
+    event: '正确分析国内主要矛盾，提出主要任务；坚持既反保守又反冒进、在综合平衡中稳步前进的经济建设方针。',
+    quote: '人民对于经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾',
+    meaning: '探索社会主义建设道路的重要成果；正确路线后来未能坚持下去。',
+    memo: '八大：主要矛盾 + 集中力量发展生产力。'
+  },
+  {
+    id: '1956-transformation',
+    date: '1956年12月', year: '1956', md: '12月', period: 'socialist', types: ['事件'], hot: true,
+    title: '三大改造基本完成', place: '全国',
+    event: '对农业、手工业和资本主义工商业的社会主义改造基本完成。',
+    meaning: '社会主义公有制经济占主体；社会主义制度基本建立；中国进入社会主义初级阶段。',
+    memo: '1956：三大改造完成，社会主义制度基本建立。'
+  },
+  {
+    id: '1957-contradiction',
+    date: '1957年2月', year: '1957', md: '2月', period: 'socialist', types: ['文献', '口号'], hot: true,
+    title: '《关于正确处理人民内部矛盾的问题》', place: '北京',
+    event: '毛泽东提出两类不同性质矛盾的学说，把正确处理人民内部矛盾作为国家政治生活的主题。',
+    quote: '团结—批评—团结',
+    docs: '《关于正确处理人民内部矛盾的问题》',
+    meaning: '丰富和发展了马克思主义关于社会主义社会矛盾的学说；为社会主义建设提供了理论指导。',
+    memo: '两类矛盾：敌我矛盾 + 人民内部矛盾。'
+  },
+  {
+    id: '1958-leap',
+    date: '1958年', year: '1958', md: '', period: 'socialist', types: ['事件', '口号'],
+    title: '“大跃进”和人民公社化运动', place: '全国',
+    event: '发动“大跃进”和人民公社化运动，以高指标、瞎指挥、浮夸风和“共产风”为主要标志的“左”倾错误严重泛滥。',
+    quote: '鼓足干劲、力争上游、多快好省地建设社会主义',
+    meaning: '社会主义建设道路探索中的严重曲折；教训是必须尊重客观经济规律、坚持实事求是。',
+    memo: '1958：大跃进、人民公社化，严重曲折。'
+  },
+  {
+    id: '1961-eight',
+    date: '1961年1月', year: '1961', md: '1月', period: 'socialist', types: ['会议', '口号'],
+    title: '中共八届九中全会与“八字方针”', place: '北京',
+    event: '中共八届九中全会正式决定对国民经济实行“调整、巩固、充实、提高”的方针。',
+    quote: '调整、巩固、充实、提高',
+    meaning: '纠正“左”倾错误；国民经济得到恢复和发展。',
+    memo: '八字方针：调整、巩固、充实、提高。'
+  },
+  {
+    id: '1964-bomb',
+    date: '1964年10月', year: '1964', md: '10月', period: 'socialist', types: ['事件'],
+    title: '第一颗原子弹爆炸成功', place: '新疆罗布泊',
+    event: '中国第一颗原子弹爆炸成功。',
+    meaning: '打破核垄断；是中国科技自立自强的重要里程碑；提高了中国的国际地位。',
+    memo: '1964：第一颗原子弹。'
+  },
+  {
+    id: '1966-culture',
+    date: '1966年5月', year: '1966', md: '5月', period: 'socialist', types: ['事件'], hot: true,
+    title: '“文化大革命”开始', place: '全国',
+    event: '“五一六通知”发出，“文化大革命”开始；1976年10月粉碎“四人帮”后结束。',
+    meaning: '给党、国家和各族人民带来严重灾难的内乱；教训是必须坚持以经济建设为中心、加强社会主义民主法制建设。',
+    memo: '1966—1976：文革，严重曲折。'
+  },
+  {
+    id: '1971-un',
+    date: '1971年10月', year: '1971', md: '10月', period: 'socialist', types: ['事件'],
+    title: '恢复联合国合法席位', place: '纽约联合国总部',
+    event: '第26届联合国大会通过第2758号决议，恢复中华人民共和国在联合国的一切合法权利。',
+    meaning: '中国外交的重大胜利；国际地位显著提高；为对外开放和国际合作创造条件。',
+    memo: '1971：恢复联合国合法席位。'
+  },
+  {
+    id: '1972-nixon',
+    date: '1972年2月', year: '1972', md: '2月', period: 'socialist', types: ['事件', '文献'],
+    title: '尼克松访华', place: '北京—上海',
+    event: '美国总统尼克松访华，中美双方在上海发表《中美联合公报》。',
+    docs: '《中美联合公报》（上海公报）',
+    meaning: '中美关系开始走向正常化；带动中国外交新格局的形成。',
+    memo: '1972：尼克松访华，中美关系破冰。'
+  },
+  {
+    id: '1976-gang',
+    date: '1976年10月', year: '1976', md: '10月', period: 'socialist', types: ['事件'], hot: true,
+    title: '粉碎“四人帮”', place: '北京',
+    event: '粉碎江青反革命集团，“文化大革命”结束。',
+    meaning: '党和国家事业发展的历史性转折；为改革开放和社会主义现代化建设新时期的开辟创造了前提。',
+    memo: '1976.10：粉碎四人帮，文革结束。'
+  },
+
+  /* ========== 04 改革开放和社会主义现代化建设 ========== */
+  {
+    id: '1978-truth',
+    date: '1978年5月', year: '1978', md: '5月', period: 'reform', types: ['事件', '文献'], hot: true,
+    title: '真理标准问题大讨论', place: '全国',
+    event: '《实践是检验真理的唯一标准》发表，引发全国性的真理标准问题大讨论。',
+    docs: '《实践是检验真理的唯一标准》',
+    meaning: '冲破“两个凡是”的束缚；极大解放了人们的思想；为党的十一届三中全会作了思想准备。',
+    memo: '真理标准讨论：解放思想，冲破“两个凡是”。'
+  },
+  {
+    id: '1978-3rdplenum',
+    date: '1978年12月18日', year: '1978', md: '12.18', period: 'reform', types: ['会议', '口号'], hot: true,
+    title: '中共十一届三中全会', place: '北京',
+    event: '重新确立解放思想、实事求是的思想路线；停止使用“以阶级斗争为纲”的口号，把党和国家工作重心转移到经济建设上来；实行改革开放。',
+    quote: '解放思想、实事求是；改革开放',
+    meaning: '新中国成立以来党的历史上具有深远意义的伟大转折；开启改革开放和社会主义现代化建设新时期；形成以邓小平为核心的党中央领导集体。',
+    memo: '三中：伟大转折，改革开放，重心转移。'
+  },
+  {
+    id: '1979-fourprinciples',
+    date: '1979年3月', year: '1979', md: '3月', period: 'reform', types: ['口号'], hot: true,
+    title: '四项基本原则', place: '北京',
+    event: '邓小平在党的理论工作务虚会上提出坚持四项基本原则。',
+    quote: '坚持社会主义道路，坚持人民民主专政，坚持中国共产党的领导，坚持马克思列宁主义、毛泽东思想',
+    meaning: '立国之本；改革开放和社会主义现代化建设的政治保证。',
+    memo: '四项基本原则：立国之本。'
+  },
+  {
+    id: '1979-sez',
+    date: '1979年7月', year: '1979', md: '7月', period: 'reform', types: ['事件'],
+    title: '试办经济特区', place: '深圳、珠海、汕头、厦门',
+    event: '中共中央、国务院决定在深圳、珠海、汕头、厦门试办经济特区。',
+    meaning: '对外开放的重要窗口；经济体制改革的“试验田”；推动沿海地区率先发展。',
+    memo: '1979：深圳、珠海、汕头、厦门。'
+  },
+  {
+    id: '1981-resolution2',
+    date: '1981年6月', year: '1981', md: '6月', period: 'reform', types: ['会议', '文献'], hot: true,
+    title: '中共十一届六中全会', place: '北京',
+    event: '通过《关于建国以来党的若干历史问题的决议》。',
+    docs: '《关于建国以来党的若干历史问题的决议》',
+    meaning: '党的第二个历史决议；科学评价毛泽东同志和毛泽东思想的历史地位；彻底否定“文化大革命”；标志着党在指导思想上的拨乱反正胜利完成。',
+    memo: '第二个历史决议：1981，评价毛泽东。'
+  },
+  {
+    id: '1982-congress12',
+    date: '1982年9月1日', year: '1982', md: '9.1', period: 'reform', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第十二次全国代表大会', place: '北京',
+    event: '邓小平在开幕词中提出“走自己的道路，建设有中国特色的社会主义”。',
+    quote: '建设有中国特色的社会主义',
+    meaning: '中国特色社会主义命题正式提出；为社会主义现代化建设指明了根本方向。',
+    memo: '十二大：中国特色社会主义命题。'
+  },
+  {
+    id: '1984-3rdplenum',
+    date: '1984年10月', year: '1984', md: '10月', period: 'reform', types: ['会议', '文献'], hot: false,
+    title: '中共十二届三中全会', place: '北京',
+    event: '通过《中共中央关于经济体制改革的决定》，提出社会主义经济是公有制基础上的有计划的商品经济。',
+    docs: '《中共中央关于经济体制改革的决定》',
+    meaning: '经济体制改革重点由农村转向城市；突破把计划经济同商品经济对立起来的传统观念。',
+    memo: '1984：有计划的商品经济，改革转向城市。'
+  },
+  {
+    id: '1987-congress13',
+    date: '1987年10月25日', year: '1987', md: '10.25', period: 'reform', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第十三次全国代表大会', place: '北京',
+    event: '系统阐述社会主义初级阶段理论，提出党在社会主义初级阶段的基本路线。',
+    quote: '一个中心、两个基本点',
+    docs: '《沿着有中国特色的社会主义道路前进》',
+    meaning: '社会主义初级阶段理论；基本路线是领导和团结全国各族人民，以经济建设为中心，坚持四项基本原则，坚持改革开放，自力更生，艰苦创业，为把我国建设成为富强、民主、文明的社会主义现代化国家而奋斗；提出“三步走”发展战略。',
+    memo: '十三大：初级阶段 + 一个中心两个基本点。'
+  },
+  {
+    id: '1992-south',
+    date: '1992年1月', year: '1992', md: '1月', period: 'reform', types: ['事件', '口号'], hot: true,
+    title: '邓小平南方谈话', place: '武昌—深圳—珠海—上海',
+    event: '邓小平视察南方并发表重要谈话。',
+    quote: '三个有利于；发展才是硬道理；计划和市场都是经济手段',
+    meaning: '冲破姓“资”姓“社”的束缚；深刻回答“什么是社会主义、怎样建设社会主义”；把改革开放和现代化建设推向新阶段。',
+    memo: '南方谈话：三个有利于，发展才是硬道理。'
+  },
+  {
+    id: '1992-congress14',
+    date: '1992年10月12日', year: '1992', md: '10.12', period: 'reform', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第十四次全国代表大会', place: '北京',
+    event: '确定我国经济体制改革的目标是建立社会主义市场经济体制；确立邓小平建设有中国特色社会主义理论在全党的指导地位。',
+    quote: '社会主义市场经济',
+    meaning: '改革开放和现代化建设进入新阶段；对社会主义经济理论作出重大突破。',
+    memo: '十四大：社会主义市场经济目标。'
+  },
+  {
+    id: '1997-congress15',
+    date: '1997年9月12日', year: '1997', md: '9.12', period: 'reform', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第十五次全国代表大会', place: '北京',
+    event: '把邓小平理论确立为党的指导思想并写入党章；提出公有制为主体、多种所有制经济共同发展；提出依法治国基本方略。',
+    quote: '邓小平理论；依法治国',
+    docs: '《高举邓小平理论伟大旗帜，把建设有中国特色社会主义事业全面推向二十一世纪》',
+    meaning: '邓小平理论写入党章；确立社会主义初级阶段基本经济制度；依法治国基本方略确立。',
+    memo: '十五大：邓小平理论入党章，依法治国。'
+  },
+  {
+    id: '1999-macao',
+    date: '1999年12月20日', year: '1999', md: '12.20', period: 'reform', types: ['事件'],
+    title: '澳门回归', place: '澳门',
+    event: '中国政府恢复对澳门行使主权。',
+    meaning: '“一国两制”成功实践；祖国统一大业迈出重要一步。',
+    memo: '1999：澳门回归。'
+  },
+  {
+    id: '2000-three',
+    date: '2000年2月', year: '2000', md: '2月', period: 'reform', types: ['口号'], hot: true,
+    title: '“三个代表”重要思想提出', place: '广东',
+    event: '江泽民在广东考察时提出“三个代表”重要思想。',
+    quote: '始终代表中国先进生产力的发展要求，始终代表中国先进文化的前进方向，始终代表中国最广大人民的根本利益',
+    meaning: '党的建设的伟大纲领；新世纪新阶段党和国家工作的指导思想。',
+    memo: '三个代表：生产力、文化、人民利益。'
+  },
+  {
+    id: '2001-wto',
+    date: '2001年12月', year: '2001', md: '12月', period: 'reform', types: ['事件'],
+    title: '中国加入世界贸易组织', place: '日内瓦',
+    event: '中国正式加入世界贸易组织（WTO）。',
+    meaning: '对外开放进入新阶段；中国经济深度融入世界经济体系。',
+    memo: '2001：入世，开放新阶段。'
+  },
+  {
+    id: '2002-congress16',
+    date: '2002年11月8日', year: '2002', md: '11.8', period: 'reform', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第十六次全国代表大会', place: '北京',
+    event: '把“三个代表”重要思想写入党章；提出全面建设小康社会的奋斗目标。',
+    quote: '全面建设小康社会',
+    meaning: '“三个代表”重要思想确立为党的指导思想；新世纪新阶段奋斗目标明确。',
+    memo: '十六大：三个代表入党章，全面建设小康社会。'
+  },
+  {
+    id: '2003-scientific',
+    date: '2003年10月', year: '2003', md: '10月', period: 'reform', types: ['口号'], hot: true,
+    title: '科学发展观提出', place: '北京',
+    event: '党的十六届三中全会提出坚持以人为本，树立全面、协调、可持续的发展观。',
+    quote: '以人为本，全面、协调、可持续',
+    meaning: '马克思主义关于发展的世界观和方法论的集中体现；指导我国经济社会发展。',
+    memo: '科学发展观：以人为本，全面协调可持续。'
+  },
+  {
+    id: '2007-congress17',
+    date: '2007年10月15日', year: '2007', md: '10.15', period: 'reform', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第十七次全国代表大会', place: '北京',
+    event: '把科学发展观写入党章；提出中国特色社会主义理论体系命题。',
+    quote: '科学发展观；中国特色社会主义理论体系',
+    meaning: '科学发展观写入党章；中国特色社会主义理论体系形成并不断发展。',
+    memo: '十七大：科学发展观入党章，理论体系命题。'
+  },
+  {
+    id: '2010-gdp2',
+    date: '2010年', year: '2010', md: '', period: 'reform', types: ['事件'],
+    title: '成为世界第二大经济体', place: '中国',
+    event: '中国国内生产总值超过日本，成为世界第二大经济体。',
+    meaning: '综合国力显著提升；但我国仍处于并将长期处于社会主义初级阶段的基本国情没有变。',
+    memo: '2010：第二大经济体，基本国情未变。'
+  },
+  {
+    id: '2012-congress18',
+    date: '2012年11月8日', year: '2012', md: '11.8', period: 'reform', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第十八次全国代表大会', place: '北京',
+    event: '提出全面建成小康社会；确立“五位一体”总体布局。',
+    quote: '全面建成小康社会；五位一体',
+    meaning: '中国特色社会主义进入新的发展阶段；为新时代坚持和发展中国特色社会主义作了准备。',
+    memo: '十八大：全面建成小康社会，五位一体。'
+  },
+
+  /* ========== 05 中国特色社会主义新时代 ========== */
+  {
+    id: '2012-chineseDream',
+    date: '2012年11月29日', year: '2012', md: '11.29', period: 'era', types: ['口号'], hot: true,
+    title: '提出中国梦', place: '北京',
+    event: '习近平在参观《复兴之路》展览时提出实现中华民族伟大复兴的中国梦。',
+    quote: '国家富强、民族振兴、人民幸福',
+    meaning: '中国梦的本质是国家富强、民族振兴、人民幸福；实现中国梦必须走中国道路、弘扬中国精神、凝聚中国力量。',
+    memo: '中国梦：国家富强、民族振兴、人民幸福。'
+  },
+  {
+    id: '2013-beltroad',
+    date: '2013年9—10月', year: '2013', md: '9—10月', period: 'era', types: ['事件', '口号'], hot: false,
+    title: '“一带一路”倡议提出', place: '哈萨克斯坦—印度尼西亚',
+    event: '习近平提出共建“丝绸之路经济带”和“21世纪海上丝绸之路”倡议。',
+    quote: '共商共建共享',
+    meaning: '推动构建人类命运共同体的重要实践平台；新时代对外开放和对外合作的管总规划。',
+    memo: '2013：一带一路，共商共建共享。'
+  },
+  {
+    id: '2013-3rdplenum',
+    date: '2013年11月9日', year: '2013', md: '11.9', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共十八届三中全会', place: '北京',
+    event: '通过《中共中央关于全面深化改革若干重大问题的决定》。',
+    quote: '完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化',
+    docs: '《中共中央关于全面深化改革若干重大问题的决定》',
+    meaning: '全面深化改革总目标；使市场在资源配置中起决定性作用，更好发挥政府作用；改革由局部探索、破冰突围到系统集成、全面深化。',
+    memo: '十八届三中：全面深化改革，治理现代化。'
+  },
+  {
+    id: '2014-4thplenum',
+    date: '2014年10月20日', year: '2014', md: '10.20', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共十八届四中全会', place: '北京',
+    event: '通过《中共中央关于全面推进依法治国若干重大问题的决定》。',
+    quote: '全面依法治国',
+    docs: '《中共中央关于全面推进依法治国若干重大问题的决定》',
+    meaning: '全面依法治国总目标是建设中国特色社会主义法治体系、建设社会主义法治国家；坚持依法治国、依法执政、依法行政共同推进。',
+    memo: '十八届四中：全面依法治国。'
+  },
+  {
+    id: '2015-5thplenum',
+    date: '2015年10月26日', year: '2015', md: '10.26', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共十八届五中全会', place: '北京',
+    event: '提出创新、协调、绿色、开放、共享的新发展理念；通过“十三五”规划建议。',
+    quote: '创新、协调、绿色、开放、共享',
+    docs: '《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》',
+    meaning: '新发展理念是关系我国发展全局的一场深刻变革；实现更高质量、更有效率、更加公平、更可持续、更为安全的发展。',
+    memo: '新发展理念：创新协调绿色开放共享。'
+  },
+  {
+    id: '2016-6thplenum',
+    date: '2016年10月24日', year: '2016', md: '10.24', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共十八届六中全会', place: '北京',
+    event: '专题研究全面从严治党；明确习近平总书记的核心地位；通过《关于新形势下党内政治生活的若干准则》和《中国共产党党内监督条例》。',
+    quote: '全面从严治党；四个意识',
+    docs: '《关于新形势下党内政治生活的若干准则》《中国共产党党内监督条例》',
+    meaning: '全面从严治党进入新阶段；增强政治意识、大局意识、核心意识、看齐意识。',
+    memo: '十八届六中：全面从严治党，核心地位。'
+  },
+  {
+    id: '2017-congress19',
+    date: '2017年10月18日', year: '2017', md: '10.18', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第十九次全国代表大会', place: '北京',
+    event: '作出中国特色社会主义进入新时代的重大判断；明确我国社会主要矛盾转化；把习近平新时代中国特色社会主义思想写入党章。',
+    quote: '人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾',
+    docs: '《决胜全面建成小康社会 夺取新时代中国特色社会主义伟大胜利》',
+    meaning: '新时代、新思想、新矛盾、新目标；提出到2035年基本实现社会主义现代化、到本世纪中叶建成社会主义现代化强国的战略安排。',
+    memo: '十九大：新时代，新矛盾，新思想入党章。'
+  },
+  {
+    id: '2018-3rdplenum',
+    date: '2018年2月26日', year: '2018', md: '2.26', period: 'era', types: ['会议', '文献'],
+    title: '中共十九届三中全会', place: '北京',
+    event: '审议通过《中共中央关于深化党和国家机构改革的决定》和《深化党和国家机构改革方案》。',
+    docs: '《中共中央关于深化党和国家机构改革的决定》《深化党和国家机构改革方案》',
+    meaning: '党和国家机构职能体系实现系统性、整体性重构；推进国家治理体系和治理能力现代化。',
+    memo: '十九届三中：党和国家机构改革。'
+  },
+  {
+    id: '2019-4thplenum',
+    date: '2019年10月28日', year: '2019', md: '10.28', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共十九届四中全会', place: '北京',
+    event: '专题研究坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化。',
+    quote: '坚持和完善中国特色社会主义制度，推进国家治理体系和治理能力现代化',
+    docs: '《中共中央关于坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化若干重大问题的决定》',
+    meaning: '把制度优势更好转化为治理效能；“中国之治”的制度密码；十三个方面的显著优势。',
+    memo: '十九届四中：国家治理体系和治理能力现代化。'
+  },
+  {
+    id: '2020-civilcode',
+    date: '2020年5月28日', year: '2020', md: '5.28', period: 'era', types: ['事件', '文献'], hot: false,
+    title: '《中华人民共和国民法典》通过', place: '北京',
+    event: '十三届全国人大三次会议通过《中华人民共和国民法典》。',
+    docs: '《中华人民共和国民法典》',
+    meaning: '新中国第一部以“法典”命名的法律；被称为“社会生活的百科全书”；中国特色社会主义法治建设的重大成果。',
+    memo: '2020：民法典，第一部法典。'
+  },
+  {
+    id: '2020-5thplenum',
+    date: '2020年10月26日', year: '2020', md: '10.26', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共十九届五中全会', place: '北京',
+    event: '提出新发展阶段、新发展格局；通过“十四五”规划和2035年远景目标建议。',
+    quote: '以国内大循环为主体、国内国际双循环相互促进',
+    docs: '《中共中央关于制定国民经济和社会发展第十四个五年规划和二〇三五年远景目标的建议》',
+    meaning: '开启全面建设社会主义现代化国家新征程；新发展阶段、新发展理念、新发展格局；到2035年基本实现社会主义现代化。',
+    memo: '十九届五中：新发展阶段、新发展格局、十四五。'
+  },
+  {
+    id: '2021-poverty',
+    date: '2021年2月25日', year: '2021', md: '2.25', period: 'era', types: ['事件', '口号'], hot: true,
+    title: '脱贫攻坚战全面胜利', place: '北京',
+    event: '全国脱贫攻坚总结表彰大会宣布：现行标准下9899万农村贫困人口全部脱贫，832个贫困县全部摘帽，12.8万个贫困村全部出列。',
+    quote: '上下同心、尽锐出战、精准务实、开拓创新、攻坚克难、不负人民',
+    meaning: '脱贫攻坚精神；历史性解决绝对贫困问题；为全面建成小康社会作出决定性贡献，为全球减贫事业贡献中国智慧。',
+    memo: '2021.2：脱贫攻坚全面胜利，9899万脱贫。'
+  },
+  {
+    id: '2021-century',
+    date: '2021年7月1日', year: '2021', md: '7.1', period: 'era', types: ['事件', '口号'], hot: true,
+    title: '建党100周年与全面建成小康社会', place: '北京',
+    event: '庆祝中国共产党成立100周年大会举行，庄严宣告全面建成小康社会。',
+    quote: '坚持真理、坚守理想，践行初心、担当使命，不怕牺牲、英勇斗争，对党忠诚、不负人民',
+    meaning: '伟大建党精神；第一个百年奋斗目标实现；明确“两个结合”，即把马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合。',
+    memo: '2021：建党百年，全面建成小康社会，伟大建党精神。'
+  },
+  {
+    id: '2021-6thplenum',
+    date: '2021年11月8日', year: '2021', md: '11.8', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共十九届六中全会', place: '北京',
+    event: '通过《中共中央关于党的百年奋斗重大成就和历史经验的决议》。',
+    quote: '两个确立',
+    docs: '《中共中央关于党的百年奋斗重大成就和历史经验的决议》',
+    meaning: '党的第三个历史决议；确立习近平同志党中央的核心、全党的核心地位，确立习近平新时代中国特色社会主义思想的指导地位；总结“十个坚持”历史经验。',
+    memo: '第三个历史决议：2021，“两个确立”。'
+  },
+  {
+    id: '2022-congress20',
+    date: '2022年10月16日', year: '2022', md: '10.16', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中国共产党第二十次全国代表大会', place: '北京',
+    event: '明确新时代新征程中国共产党的中心任务；系统阐述中国式现代化；提出“三个务必”。',
+    quote: '团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴',
+    docs: '《高举中国特色社会主义伟大旗帜 为全面建设社会主义现代化国家而团结奋斗》',
+    meaning: '中国式现代化是人口规模巨大的现代化、全体人民共同富裕的现代化、物质文明和精神文明相协调的现代化、人与自然和谐共生的现代化、走和平发展道路的现代化；“两步走”战略安排；“五个必由之路”；“六个必须坚持”。',
+    memo: '二十大：中国式现代化，中心任务，三个务必。'
+  },
+  {
+    id: '2023-2ndplenum',
+    date: '2023年2月26日', year: '2023', md: '2.26', period: 'era', types: ['会议', '文献'], hot: false,
+    title: '中共二十届二中全会', place: '北京',
+    event: '审议通过《党和国家机构改革方案》。',
+    docs: '《党和国家机构改革方案》',
+    meaning: '深化党和国家机构改革；为贯彻落实党的二十大决策部署提供有力保障。',
+    memo: '二十届二中：机构改革。'
+  },
+  {
+    id: '2024-3rdplenum',
+    date: '2024年7月15日', year: '2024', md: '7.15', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共二十届三中全会', place: '北京',
+    event: '通过《中共中央关于进一步全面深化改革、推进中国式现代化的决定》。',
+    quote: '进一步全面深化改革；六个坚持、七个聚焦',
+    docs: '《中共中央关于进一步全面深化改革、推进中国式现代化的决定》',
+    meaning: '进一步全面深化改革的总目标是继续完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化；到2035年全面建成高水平社会主义市场经济体制；坚持党的全面领导、坚持以人民为中心、坚持守正创新、坚持以制度建设为主线、坚持全面依法治国、坚持系统观念。',
+    memo: '二十届三中：进一步全面深化改革，中国式现代化。'
+  },
+  {
+    id: '2025-4thplenum',
+    date: '2025年10月20日', year: '2025', md: '10.20', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共二十届四中全会', place: '北京',
+    event: '审议通过《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》。',
+    quote: '“十五五”时期是基本实现社会主义现代化夯实基础、全面发力的关键时期',
+    docs: '《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》',
+    meaning: '“十四五”即将胜利完成，“十五五”规划建议是接续推进中国式现代化的总动员、总部署；为到2035年基本实现社会主义现代化奠定更加坚实的基础。',
+    memo: '二十届四中：十五五规划建议。'
+  },
+  {
+    id: '2026-fiveyear',
+    date: '2026年3月12日', year: '2026', md: '3.12', period: 'era', types: ['会议', '文献'], hot: true,
+    title: '十四届全国人大四次会议批准“十五五”规划纲要', place: '北京',
+    event: '十四届全国人大四次会议审查批准《中华人民共和国国民经济和社会发展第十五个五年规划纲要》。',
+    docs: '《中华人民共和国国民经济和社会发展第十五个五年规划纲要》',
+    meaning: '“十五五”时期是基本实现社会主义现代化夯实基础、全面发力的关键时期；规划纲要擘画未来五年发展蓝图，接续推进中国式现代化。',
+    memo: '2026两会：批准“十五五”规划纲要。'
+  },
+  {
+    id: '2026-105',
+    date: '2026年7月1日', year: '2026', md: '7.1', period: 'era', types: ['事件'],
+    title: '庆祝中国共产党成立105周年', place: '北京',
+    event: '庆祝中国共产党成立105周年大会举行，颁授“七一勋章”。',
+    meaning: '总结百余年奋斗经验；凝聚全党全国各族人民团结奋进的力量；以中国式现代化全面推进强国建设、民族复兴。',
+    memo: '2026：建党105周年。'
+  },
+  {
+    id: '2026-5thplenum',
+    date: '2026年10月26日', year: '2026', md: '10.26', period: 'era', types: ['会议', '口号'], hot: true,
+    title: '中共二十届五中全会', place: '北京',
+    event: '审议通过《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》；决定党的二十一大于2027年下半年在北京召开。',
+    quote: '习近平党建思想；持之以恒推进全面从严治党',
+    docs: '《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》',
+    meaning: '形成习近平党建思想；深刻回答建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党的重大时代课题；找到“让人民来监督政府”和“自我革命”两个跳出治乱兴衰历史周期率的答案；为党的二十大作准备。',
+    memo: '二十届五中：全面从严治党决定，二十一大2027下半年。'
+  }
+];
+
+/* 高频必背：用于“只看高频”筛选，控制在 50 个左右 */
+const CORE_HOT = new Set([
+  '1840-lake', '1901-xinchou', '1911-xinhai', '1919-mayfourth',
+  '1921-congress1', '1922-congress2', '1924-kmt1', '1925-congress4',
+  '1927-nanchang', '1927-aug7', '1927-autumn', '1927-jinggang',
+  '1929-gutian', '1930-star', '1935-zunyi', '1935-wayaobao',
+  '1937-luochuan', '1938-persist', '1938-6th', '1940-newdemocracy',
+  '1945-congress7', '1945-victory', '1949-2ndplenum', '1949-cppcc', '1949-founding',
+  '1953-plan', '1954-constitution', '1956-tenrelations', '1956-congress8', '1956-transformation',
+  '1957-contradiction', '1978-truth', '1978-3rdplenum', '1981-resolution2',
+  '1982-congress12', '1987-congress13', '1992-south', '1992-congress14',
+  '1997-congress15', '2000-three', '2002-congress16', '2007-congress17',
+  '2012-congress18', '2012-chineseDream', '2013-beltroad', '2013-3rdplenum', '2015-5thplenum',
+  '2017-congress19', '2019-4thplenum', '2020-5thplenum', '2021-poverty', '2021-century', '2021-6thplenum',
+  '2022-congress20', '2024-3rdplenum', '2025-4thplenum', '2026-fiveyear', '2026-5thplenum'
+]);
+TIMELINE.forEach(item => { item.hot = CORE_HOT.has(item.id); });
+
+/* ========== 专题速记数据 ========== */
+
+const THEORIES = [
+  {
+    no: '第一次',
+    name: '毛泽东思想',
+    answer: '回答“中国向何处去”的问题',
+    content: '新民主主义革命理论、社会主义革命和社会主义建设理论、革命军队建设和军事战略、政策和策略、思想政治工作和文化工作、党的建设等。',
+    status: '1945年中共七大写入党章',
+    color: '#a8322a'
+  },
+  {
+    no: '新的飞跃',
+    name: '中国特色社会主义理论体系',
+    answer: '回答“什么是社会主义、怎样建设社会主义”“建设什么样的党、怎样建设党”“实现什么样的发展、怎样发展”',
+    content: '邓小平理论、“三个代表”重要思想、科学发展观。',
+    status: '十五大、十六大、十七大相继写入党章',
+    color: '#35706a'
+  },
+  {
+    no: '新的飞跃',
+    name: '习近平新时代中国特色社会主义思想',
+    answer: '回答“新时代坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义”“建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国”“建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党”',
+    content: '“十个明确”“十四个坚持”“十三个方面成就”；是当代中国马克思主义、二十一世纪马克思主义，是中华文化和中国精神的时代精华。',
+    status: '2017年中共十九大写入党章，2018年载入宪法',
+    color: '#8a3b52'
+  }
+];
+
+const NUMBERS = [
+  {
+    n: '3',
+    title: '三个历史决议',
+    body: '1945年《关于若干历史问题的决议》；1981年《关于建国以来党的若干历史问题的决议》；2021年《中共中央关于党的百年奋斗重大成就和历史经验的决议》。',
+    tag: '史纲高频'
+  },
+  {
+    n: '3',
+    title: '三次理论飞跃',
+    body: '毛泽东思想；中国特色社会主义理论体系；习近平新时代中国特色社会主义思想。',
+    tag: '毛中特'
+  },
+  {
+    n: '2',
+    title: '两个确立',
+    body: '确立习近平同志党中央的核心、全党的核心地位；确立习近平新时代中国特色社会主义思想的指导地位。',
+    tag: '2021六中'
+  },
+  {
+    n: '2',
+    title: '两个维护',
+    body: '坚决维护习近平总书记党中央的核心、全党的核心地位；坚决维护党中央权威和集中统一领导。',
+    tag: '党的建设'
+  },
+  {
+    n: '2→3',
+    title: '两个务必 → 三个务必',
+    body: '两个务必：谦虚谨慎、不骄不躁，艰苦奋斗。三个务必：不忘初心、牢记使命，谦虚谨慎、艰苦奋斗，敢于斗争、善于斗争。',
+    tag: '七届二中 / 二十大'
+  },
+  {
+    n: '5',
+    title: '五位一体',
+    body: '经济建设、政治建设、文化建设、社会建设、生态文明建设。',
+    tag: '总体布局'
+  },
+  {
+    n: '4',
+    title: '四个全面',
+    body: '全面建设社会主义现代化国家、全面深化改革、全面依法治国、全面从严治党。',
+    tag: '战略布局'
+  },
+  {
+    n: '5',
+    title: '新发展理念',
+    body: '创新、协调、绿色、开放、共享。',
+    tag: '十八届五中'
+  },
+  {
+    n: '5',
+    title: '五个必由之路',
+    body: '坚持党的全面领导；中国特色社会主义；团结奋斗；贯彻新发展理念；全面从严治党。',
+    tag: '二十大'
+  },
+  {
+    n: '6',
+    title: '六个必须坚持',
+    body: '人民至上、自信自立、守正创新、问题导向、系统观念、胸怀天下。',
+    tag: '二十大'
+  },
+  {
+    n: '9',
+    title: '中国式现代化本质要求',
+    body: '坚持中国共产党领导，坚持中国特色社会主义，实现高质量发展，发展全过程人民民主，丰富人民精神世界，实现全体人民共同富裕，促进人与自然和谐共生，推动构建人类命运共同体，创造人类文明新形态。',
+    tag: '二十大'
+  },
+  {
+    n: '1',
+    title: '一个中心任务',
+    body: '团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴。',
+    tag: '二十大'
+  }
+];
+
+const TABLES = {
+  contradictions: {
+    title: '主要矛盾演变',
+    note: '记忆主线：两对矛盾 → 两个阶级两条道路 → 经济文化需要 → 物质文化需要 → 美好生活需要。',
+    head: ['历史阶段', '主要矛盾', '出处 / 关键词'],
+    widths: ['17%', '58%', '25%'],
+    rows: [
+      ['1840—1949<br>半殖民地半封建社会', '帝国主义和中华民族的矛盾，封建主义和人民大众的矛盾。其中，帝国主义和中华民族的矛盾是最主要的矛盾。', '近代中国<br>两对矛盾'],
+      ['1949—1956<br>新民主主义社会', '工人阶级和资产阶级的矛盾，社会主义道路和资本主义道路的矛盾。', '七届二中全会<br>“两个矛盾”'],
+      ['1956—1981<br>社会主义社会', '人民对于经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾。', '中共八大<br>实质是先进制度同落后生产力'],
+      ['1981—2017<br>改革开放新时期', '人民日益增长的物质文化需要同落后的社会生产之间的矛盾。', '十一届六中全会<br>“物质文化需要”'],
+      ['2017—<br>新时代', '人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾。', '中共十九大<br>“美好生活”']
+    ]
+  },
+  land: {
+    title: '土地政策演变',
+    note: '一条主线：封建土地所有制 → 农民土地所有制 → 集体所有制；改革开放后实行家庭承包经营。',
+    head: ['时期', '政策 / 文件', '核心内容', '考点'],
+    widths: ['18%', '27%', '37%', '18%'],
+    rows: [
+      ['土地革命战争<br>1927—1937', '《井冈山土地法》（1928）<br>《兴国土地法》（1929）', '没收地主土地分配给农民；井冈山规定没收一切土地，兴国改为没收公共土地及地主阶级土地。', '第一部土地法<br>“没收一切”到“没收地主”'],
+      ['抗日战争<br>1937—1945', '减租减息政策', '地主减租减息，农民交租交息。', '既调动农民抗日积极性，又团结地主抗日'],
+      ['解放战争<br>1946—1949', '《五四指示》（1946）<br>《中国土地法大纲》（1947）', '废除封建性及半封建性剥削的土地制度，实行耕者有其田。', '“耕者有其田”'],
+      ['新中国成立初期<br>1950—1952', '《中华人民共和国土地改革法》（1950）', '废除地主阶级封建剥削的土地所有制，实行农民的土地所有制；保存富农经济。', '农民土地所有制<br>1952年底基本完成'],
+      ['社会主义改造<br>1953—1956', '农业合作化', '变农民土地所有制为集体所有制。', '社会主义公有制'],
+      ['改革开放以来<br>1978—', '家庭联产承包责任制<br>“三权分置”', '土地所有权归集体，承包经营权归农户；新时代所有权、承包权、经营权分置并行。', '不变的是集体所有<br>变化的是经营方式']
+    ]
+  },
+  front: {
+    title: '统一战线演变',
+    note: '口诀：国民革命联合战线 → 工农民主 → 抗日民族 → 人民民主 → 爱国统一战线。',
+    head: ['时期', '统一战线名称', '标志 / 文件', '阶级构成与特点'],
+    widths: ['20%', '24%', '26%', '30%'],
+    rows: [
+      ['国民革命<br>1924—1927', '国民革命联合战线', '国民党一大；第一次国共合作', '工人、农民、城市小资产阶级、民族资产阶级；党内合作'],
+      ['土地革命战争<br>1927—1937', '工农民主统一战线', '井冈山革命根据地；中华苏维埃共和国', '工人、农民、城市小资产阶级；最狭窄'],
+      ['抗日战争<br>1937—1945', '抗日民族统一战线', '瓦窑堡会议提出；西安事变初步形成；七七事变后正式形成', '最广泛；国共第二次合作；坚持独立自主'],
+      ['解放战争<br>1945—1949', '人民民主统一战线', '重庆谈判；中国人民政治协商会议', '人民大众；反对国民党反动统治'],
+      ['改革开放以来<br>1978—', '爱国统一战线', '新时期统一战线', '全体社会主义劳动者、社会主义事业的建设者、拥护社会主义的爱国者、拥护祖国统一和致力于中华民族伟大复兴的爱国者']
+    ]
+  }
+};
+
+const CONFUSIONS = [
+  ['1921 / 1922 / 1923', '中共一大 / 二大 / 三大', '建党 / 第一次提出民主革命纲领 / 国共合作'],
+  ['1927年8月—10月', '南昌起义 / 八七会议 / 秋收起义 / 井冈山', '第一枪 / 枪杆子里面出政权 / 转兵农村 / 第一个农村根据地'],
+  ['1935年', '遵义会议 / 一二·九运动 / 瓦窑堡会议', '生死攸关转折点 / 抗日救亡新高潮 / 抗日民族统一战线策略'],
+  ['1937年', '七七事变 / 洛川会议 / 平型关大捷', '全民族抗战开始 / 全面抗战路线 / 首次大捷'],
+  ['1945年', '中共七大 / 抗战胜利 / 重庆谈判', '毛泽东思想入党章 / 第一次完全胜利 / 双十协定'],
+  ['1949年', '七届二中全会 / 渡江战役 / 新中国成立', '重心转移+两个务必 / 南京解放 / 站起来'],
+  ['1956年', '《论十大关系》 / 三大改造完成 / 中共八大', '独立探索 / 社会主义制度建立 / 主要矛盾'],
+  ['1978年', '真理标准讨论 / 十一届三中全会', '思想准备 / 伟大转折'],
+  ['1992年', '南方谈话 / 中共十四大', '破姓资姓社 / 社会主义市场经济目标'],
+  ['2012年', '中共十八大 / 提出中国梦', '全面建成小康社会 / 中华民族伟大复兴'],
+  ['2017 / 2021 / 2022', '十九大 / 十九届六中全会 / 二十大', '新时代 / 第三个历史决议 / 中国式现代化'],
+  ['2024 / 2025 / 2026', '二十届三中全会 / 二十届四中全会 / 二十届五中全会', '进一步全面深化改革 / “十五五”规划建议 / 全面从严治党决定']
+];
+
+const MNEMONIC = [
+  '一大建党二大纲，三大合作八七枪；',
+  '古田建军遵义转，瓦窑统战洛川全；',
+  '六届六中中国化，七大思想入党章；',
+  '七届二中工作转，八大矛盾搞建设；',
+  '十一三中开新局，十二特色十三阶段；',
+  '十四市场十五理论，十六代表十七发展；',
+  '十八小康十九新时，二十现代新征程；',
+  '三中改革四中规划，五中治党迎二一。'
+];
+
+const GOLDEN = [
+  { q: '枪杆子里面出政权', src: '八七会议（1927）' },
+  { q: '星星之火，可以燎原', src: '毛泽东（1930）' },
+  { q: '兵民是胜利之本', src: '《论持久战》（1938）' },
+  { q: '马克思主义中国化', src: '中共六届六中全会（1938）' },
+  { q: '两个务必', src: '中共七届二中全会（1949）' },
+  { q: '一化三改', src: '过渡时期总路线（1953）' },
+  { q: '解放思想、实事求是', src: '中共十一届三中全会（1978）' },
+  { q: '建设有中国特色的社会主义', src: '中共十二大（1982）' },
+  { q: '一个中心、两个基本点', src: '中共十三大（1987）' },
+  { q: '三个有利于', src: '邓小平南方谈话（1992）' },
+  { q: '三个代表', src: '江泽民（2000）' },
+  { q: '科学发展观', src: '十六届三中全会（2003）' },
+  { q: '中国梦', src: '习近平（2012）' },
+  { q: '新发展理念', src: '十八届五中全会（2015）' },
+  { q: '两个确立', src: '十九届六中全会（2021）' },
+  { q: '中国式现代化', src: '中共二十大（2022）' },
+  { q: '三个务必', src: '中共二十大（2022）' },
+  { q: '六个必须坚持', src: '中共二十大（2022）' },
+  { q: '进一步全面深化改革', src: '二十届三中全会（2024）' },
+  { q: '习近平党建思想', src: '二十届五中全会（2026）' }
+];
+
+(function () {
+  'use strict';
+
+  const $ = (sel, root) => (root || document).querySelector(sel);
+  const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+  const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const STORAGE_KEY = 'kyzz-timeline-memorized-v1';
+  const PERIOD_BY_KEY = Object.fromEntries(PERIODS.map(p => [p.key, p]));
+
+  const state = { period: 'all', type: 'all' };
+
+  function loadMemory() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const arr = JSON.parse(raw || '[]');
+      const valid = new Set(TIMELINE.map(x => x.id));
+      return new Set((Array.isArray(arr) ? arr : []).filter(id => valid.has(id)));
+    } catch (err) {
+      return new Set();
+    }
+  }
+
+  let memorized = loadMemory();
+
+  const els = {
+    periodGrid: $('#periodGrid'),
+    periodFilter: $('#periodFilter'),
+    typeFilter: $('#typeFilter'),
+    timelineWrap: $('#timelineWrap'),
+    emptyState: $('#emptyState'),
+    search: $('#searchInput'),
+    hotOnly: $('#hotOnly'),
+    unmemOnly: $('#unmemOnly'),
+    toggleAll: $('#toggleAll'),
+    reciteBtn: $('#reciteBtn'),
+    printBtn: $('#printBtn'),
+    resetProgress: $('#resetProgress'),
+    progressDone: $('#progressDone'),
+    progressTotal: $('#progressTotal'),
+    progressBar: $('#progressBar'),
+    statNodes: $('#statNodes'),
+    statMeetings: $('#statMeetings'),
+    statDocs: $('#statDocs'),
+    statHot: $('#statHot'),
+    theoryGrid: $('#theoryGrid'),
+    numbersGrid: $('#numbersGrid'),
+    mnemonic: $('#mnemonic'),
+    confusionList: $('#confusionList'),
+    tables: $('#tables'),
+    goldenGrid: $('#goldenGrid'),
+    backTop: $('#backTop'),
+    toast: $('#toast'),
+    readProgress: $('#readProgress')
+  };
+
+  function esc(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, ch => ({
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;'
+    }[ch]));
+  }
+
+  // 表格数据中允许使用 <br> 进行换行
+  function rich(value) {
+    return esc(value).replace(/&lt;br\s*\/?&gt;/gi, '<br>');
+  }
+
+  function norm(value) {
+    return String(value == null ? '' : value).toLowerCase().replace(/\s+/g, '');
+  }
+
+  function countByPeriod(key) {
+    return TIMELINE.filter(item => item.period === key).length;
+  }
+
+  function renderStats() {
+    els.statNodes.textContent = TIMELINE.length;
+    els.statMeetings.textContent = TIMELINE.filter(item => item.types.includes('会议')).length;
+    els.statDocs.textContent = TIMELINE.filter(item => item.docs).length;
+    els.statHot.textContent = TIMELINE.filter(item => item.hot).length;
+    els.progressTotal.textContent = ' / ' + TIMELINE.length;
+  }
+
+  function renderOverview() {
+    els.periodGrid.innerHTML = PERIODS.map(p => `
+      <button class="period-card" type="button" data-period="${p.key}" style="--pc:${p.color}" aria-label="查看${p.name}">
+        <span class="period-index">${p.index}</span>
+        <span class="period-range">${p.range}</span>
+        <strong>${p.name}</strong>
+        <span class="period-count">${countByPeriod(p.key)} 个节点</span>
+        <span class="period-keys">${p.keywords.join(' · ')}</span>
+      </button>
+    `).join('');
+  }
+
+  function renderPeriodFilter() {
+    const options = [{ key: 'all', label: '全部时期', title: '全部历史时期' }].concat(
+      PERIODS.map(p => ({ key: p.key, label: p.name.replace('革命', '').replace('和社会主义现代化建设', ''), title: p.name }))
+    );
+    const shortLabels = {
+      old: '旧民主',
+      new: '新民主',
+      socialist: '革命建设',
+      reform: '改革开放',
+      era: '新时代'
+    };
+    els.periodFilter.innerHTML = options.map(option => `
+      <button class="filter-btn${option.key === 'all' ? ' active' : ''}" type="button"
+        data-period="${option.key}" aria-pressed="${option.key === 'all'}" title="${esc(option.title)}">
+        ${option.key === 'all' ? '全部' : shortLabels[option.key]}
+      </button>
+    `).join('');
+  }
+
+  function renderTypeFilter() {
+    const options = [
+      { key: 'all', label: '全部' },
+      { key: '会议', label: '会议' },
+      { key: '事件', label: '事件' },
+      { key: '文献', label: '文献' },
+      { key: '口号', label: '口号·理论' }
+    ];
+    els.typeFilter.innerHTML = options.map(option => `
+      <button class="filter-btn${option.key === 'all' ? ' active' : ''}" type="button"
+        data-type="${option.key}" aria-pressed="${option.key === 'all'}">
+        ${option.label}
+      </button>
+    `).join('');
+  }
+
+  function renderItem(item) {
+    const types = item.types.join(' · ');
+    const search = norm([
+      item.date, item.year, item.title, item.place, item.event,
+      item.quote, item.docs, item.meaning, item.memo, item.types.join(' ')
+    ].join(' '));
+
+    return `
+      <article class="tl-item" id="node-${esc(item.id)}" data-id="${esc(item.id)}"
+        data-period="${item.period}" data-types="${esc(item.types.join(','))}"
+        data-hot="${item.hot ? '1' : '0'}" data-search="${esc(search)}">
+        <div class="tl-date" aria-hidden="true">
+          <b>${esc(item.year)}</b>
+          <span>${esc(item.md || '年')}</span>
+        </div>
+        <div class="tl-axis" aria-hidden="true"><i></i></div>
+        <div class="card-shell">
+          <details class="card" open>
+            <summary>
+              <div class="head-main">
+                <div class="card-kicker">
+                  <span>${esc(types)}</span>
+                  ${item.place ? `<span class="place">${esc(item.place)}</span>` : ''}
+                  ${item.hot ? '<span class="hot-badge">高频</span>' : ''}
+                </div>
+                <h3><span class="m-date">${esc(item.date)}</span>${esc(item.title)}</h3>
+              </div>
+              <div class="head-actions">
+                <button class="check" type="button" data-check="${esc(item.id)}"
+                  aria-label="标记《${esc(item.title)}》为已背" aria-pressed="false" title="标记为已背">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.3L19 7"></path></svg>
+                </button>
+                <span class="chev" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg>
+                </span>
+              </div>
+            </summary>
+            <div class="card-body">
+              <div class="row">
+                <span class="label">发生了什么</span>
+                <p>${esc(item.event)}</p>
+              </div>
+              ${item.quote ? `
+                <div class="callout quote">
+                  <span class="label">口号 / 理论</span>
+                  <p>“${esc(item.quote)}”</p>
+                </div>` : ''}
+              ${item.docs ? `
+                <div class="callout doc">
+                  <span class="label">文件 / 著作</span>
+                  <p>${esc(item.docs)}</p>
+                </div>` : ''}
+              <div class="row meaning">
+                <span class="label">意义 · 考点</span>
+                <p>${esc(item.meaning)}</p>
+              </div>
+              <div class="memo">
+                <span class="tag">必背</span>
+                <p>${esc(item.memo)}</p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline() {
+    els.timelineWrap.innerHTML = PERIODS.map(period => {
+      const items = TIMELINE.filter(item => item.period === period.key);
+      return `
+        <section class="period-section" id="period-${period.key}" data-section="${period.key}" style="--pc:${period.color}">
+          <header class="period-head">
+            <div class="period-num" aria-hidden="true">${period.index}</div>
+            <div>
+              <p class="range">${period.range}</p>
+              <h2>${period.name}</h2>
+            </div>
+            <p class="period-intro">${period.intro}</p>
+          </header>
+          <div class="timeline">${items.map(renderItem).join('')}</div>
+        </section>
+      `;
+    }).join('');
+  }
+
+  function renderTheory() {
+    els.theoryGrid.innerHTML = THEORIES.map(item => `
+      <article class="theory-card" style="--tc:${item.color}">
+        <div class="theory-top">
+          <span class="theory-no">${esc(item.no)}</span>
+          <span class="theory-label">理论成果</span>
+        </div>
+        <h3>${esc(item.name)}</h3>
+        <p class="theory-answer">${esc(item.answer)}</p>
+        <div class="theory-content">${esc(item.content)}</div>
+        <div class="theory-status">${esc(item.status)}</div>
+      </article>
+    `).join('');
+  }
+
+  function renderNumbers() {
+    els.numbersGrid.innerHTML = NUMBERS.map(item => `
+      <article class="number-card">
+        <b>${esc(item.n)}</b>
+        <div>
+          <h4>${esc(item.title)}</h4>
+          <p>${esc(item.body)}</p>
+          <em>${esc(item.tag)}</em>
+        </div>
+      </article>
+    `).join('');
+  }
+
+  function renderMnemonic() {
+    els.mnemonic.innerHTML = MNEMONIC.map(line => `<p>${esc(line)}</p>`).join('');
+  }
+
+  function renderConfusions() {
+    els.confusionList.innerHTML = CONFUSIONS.map(row => `
+      <div class="confusion-item">
+        <b>${esc(row[0])}</b>
+        <p>${esc(row[1])}</p>
+        <p class="point">${esc(row[2])}</p>
+      </div>
+    `).join('');
+  }
+
+  function renderTables() {
+    const order = ['contradictions', 'land', 'front'];
+    els.tables.innerHTML = order.map(key => {
+      const table = TABLES[key];
+      if (!table) return '';
+      return `
+        <section class="table-block">
+          <div class="table-head">
+            <div>
+              <h3>${esc(table.title)}</h3>
+              <p>${esc(table.note)}</p>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <colgroup>${table.widths.map(width => `<col style="width:${width}">`).join('')}</colgroup>
+              <thead><tr>${table.head.map(cell => `<th>${esc(cell)}</th>`).join('')}</tr></thead>
+              <tbody>${table.rows.map(row => `<tr>${row.map(cell => `<td>${rich(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
+            </table>
+          </div>
+        </section>
+      `;
+    }).join('');
+  }
+
+  function renderGolden() {
+    els.goldenGrid.innerHTML = GOLDEN.map(item => `
+      <div class="golden-item">
+        <b>“${esc(item.q)}”</b>
+        <span>${esc(item.src)}</span>
+      </div>
+    `).join('');
+  }
+
+  function syncItem(item) {
+    const done = memorized.has(item.dataset.id);
+    item.classList.toggle('done', done);
+    const check = $('.check', item);
+    if (check) {
+      check.setAttribute('aria-pressed', done ? 'true' : 'false');
+      check.title = done ? '取消已背' : '标记为已背';
+      check.setAttribute('aria-label', (done ? '取消已背：' : '标记为已背：') + (item.querySelector('h3') ? item.querySelector('h3').textContent.trim() : ''));
+    }
+  }
+
+  function syncChecks() {
+    $$('.tl-item').forEach(syncItem);
+    updateProgress();
+  }
+
+  function saveMemory() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(memorized)));
+    } catch (err) {
+      /* 本地文件或隐私模式下可能不可写，忽略即可 */
+    }
+  }
+
+  function updateProgress() {
+    const total = TIMELINE.length;
+    const done = memorized.size;
+    els.progressDone.textContent = done;
+    els.progressTotal.textContent = ' / ' + total;
+    els.progressBar.style.width = total ? (done / total * 100).toFixed(2) + '%' : '0%';
+  }
+
+  function updateToggleText() {
+    const details = $$('details.card').filter(d => {
+      const item = d.closest('.tl-item');
+      return !item || !item.hidden;
+    });
+    if (!details.length) return;
+    const anyOpen = details.some(d => d.open);
+    els.toggleAll.textContent = anyOpen ? '全部收起' : '全部展开';
+  }
+
+  function openAll() {
+    $$('details.card').forEach(d => { d.open = true; });
+    updateToggleText();
+  }
+
+  function closeAll() {
+    $$('details.card').forEach(d => { d.open = false; });
+    updateToggleText();
+  }
+
+  function applyFilters() {
+    const query = norm(els.search.value);
+    const hotOnly = els.hotOnly.checked;
+    const unmemOnly = els.unmemOnly.checked;
+    let visible = 0;
+
+    $$('.period-section').forEach(section => {
+      let count = 0;
+      $$('.tl-item', section).forEach(item => {
+        const matchPeriod = state.period === 'all' || item.dataset.period === state.period;
+        const matchType = state.type === 'all' || item.dataset.types.split(',').includes(state.type);
+        const matchHot = !hotOnly || item.dataset.hot === '1';
+        const matchUnmem = !unmemOnly || !memorized.has(item.dataset.id);
+        const matchQuery = !query || item.dataset.search.includes(query);
+        const show = matchPeriod && matchType && matchHot && matchUnmem && matchQuery;
+        item.hidden = !show;
+        if (show) count += 1;
+      });
+      section.hidden = count === 0;
+      visible += count;
+    });
+
+    els.emptyState.hidden = visible !== 0;
+    updateToggleText();
+  }
+
+  function setPeriod(key, shouldScroll) {
+    state.period = key;
+    $$('#periodFilter .filter-btn').forEach(btn => {
+      const active = btn.dataset.period === key;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    $$('.period-card').forEach(card => {
+      card.classList.toggle('active', card.dataset.period === key);
+    });
+    applyFilters();
+
+    if (shouldScroll) {
+      const target = key === 'all' ? els.timelineWrap : document.getElementById('period-' + key);
+      if (target) {
+        target.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' });
+      }
+    }
+  }
+
+  function setType(key) {
+    state.type = key;
+    $$('#typeFilter .filter-btn').forEach(btn => {
+      const active = btn.dataset.type === key;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    applyFilters();
+  }
+
+  let toastTimer = null;
+  function showToast(message) {
+    els.toast.textContent = message;
+    els.toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => els.toast.classList.remove('show'), 2200);
+  }
+
+  function clearFilters() {
+    els.search.value = '';
+    els.hotOnly.checked = false;
+    els.unmemOnly.checked = false;
+    state.period = 'all';
+    state.type = 'all';
+    $$('#periodFilter .filter-btn').forEach(btn => {
+      const active = btn.dataset.period === 'all';
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    $$('.period-card').forEach(card => card.classList.remove('active'));
+    $$('#typeFilter .filter-btn').forEach(btn => {
+      const active = btn.dataset.type === 'all';
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    applyFilters();
+    els.search.focus();
+  }
+
+  function bindEvents() {
+    document.addEventListener('click', event => {
+      const check = event.target.closest('.check');
+      if (!check) return;
+      event.preventDefault();
+      event.stopPropagation();
+
+      const item = check.closest('.tl-item');
+      if (!item) return;
+      const id = item.dataset.id;
+      if (memorized.has(id)) {
+        memorized.delete(id);
+      } else {
+        memorized.add(id);
+      }
+      saveMemory();
+      syncItem(item);
+      updateProgress();
+      updateToggleText();
+    });
+
+    els.periodFilter.addEventListener('click', event => {
+      const btn = event.target.closest('.filter-btn');
+      if (!btn) return;
+      setPeriod(btn.dataset.period, true);
+    });
+
+    els.typeFilter.addEventListener('click', event => {
+      const btn = event.target.closest('.filter-btn');
+      if (!btn) return;
+      setType(btn.dataset.type);
+    });
+
+    els.periodGrid.addEventListener('click', event => {
+      const card = event.target.closest('.period-card');
+      if (!card) return;
+      setPeriod(card.dataset.period, true);
+    });
+
+    let searchTimer = null;
+    els.search.addEventListener('input', () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(applyFilters, 90);
+    });
+
+    els.hotOnly.addEventListener('change', applyFilters);
+    els.unmemOnly.addEventListener('change', applyFilters);
+
+    els.toggleAll.addEventListener('click', () => {
+      const anyOpen = $$('details.card').some(d => d.open && !d.closest('.tl-item').hidden);
+      if (anyOpen) {
+        closeAll();
+      } else {
+        openAll();
+      }
+    });
+
+    els.reciteBtn.addEventListener('click', () => {
+      const active = document.body.classList.toggle('recite-active');
+      if (active) {
+        closeAll();
+        els.reciteBtn.textContent = '退出背诵';
+        showToast('背诵模式：先看标题回忆，再点开核对');
+      } else {
+        openAll();
+        els.reciteBtn.textContent = '背诵模式';
+      }
+      updateToggleText();
+    });
+
+    els.printBtn.addEventListener('click', () => {
+      openAll();
+      setTimeout(() => window.print(), 80);
+    });
+
+    els.resetProgress.addEventListener('click', () => {
+      if (!memorized.size) {
+        showToast('还没有已背记录');
+        return;
+      }
+      if (window.confirm('确定清空全部背诵进度？')) {
+        memorized.clear();
+        saveMemory();
+        syncChecks();
+        applyFilters();
+        showToast('背诵进度已重置');
+      }
+    });
+
+    els.emptyState.addEventListener('click', event => {
+      if (event.target.closest('#clearFilters')) clearFilters();
+    });
+
+    document.addEventListener('keydown', event => {
+      const tag = (event.target.tagName || '').toLowerCase();
+      const typing = tag === 'input' || tag === 'textarea' || event.target.isContentEditable;
+      if (event.key === '/' && !typing) {
+        event.preventDefault();
+        els.search.focus();
+      }
+      if (event.key === 'Escape' && event.target === els.search) {
+        els.search.value = '';
+        els.search.blur();
+        applyFilters();
+      }
+    });
+
+    document.addEventListener('toggle', updateToggleText, true);
+
+    window.addEventListener('beforeprint', openAll);
+
+    let scrollTicking = false;
+    window.addEventListener('scroll', () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      requestAnimationFrame(() => {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const height = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = height > 0 ? Math.min(100, Math.max(0, scrollTop / height * 100)) : 0;
+        els.readProgress.style.width = pct + '%';
+        els.backTop.classList.toggle('show', scrollTop > 700);
+        scrollTicking = false;
+      });
+    }, { passive: true });
+
+    els.backTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' });
+    });
+  }
+
+  function init() {
+    renderStats();
+    renderOverview();
+    renderPeriodFilter();
+    renderTypeFilter();
+    renderTimeline();
+    renderTheory();
+    renderNumbers();
+    renderMnemonic();
+    renderConfusions();
+    renderTables();
+    renderGolden();
+    bindEvents();
+    syncChecks();
+    applyFilters();
+    updateToggleText();
+
+    // 支持 #period-new 这类深链接；渲染完成后再定位，避免锚点不存在
+    if (location.hash) {
+      const hash = location.hash.slice(1);
+      const periodKey = hash.startsWith('period-') ? hash.replace('period-', '') : null;
+      const jump = target => {
+        if (!target) return;
+        const top = target.getBoundingClientRect().top + window.scrollY - 118;
+        window.scrollTo({ top, behavior: 'auto' });
+      };
+      if (periodKey && PERIOD_BY_KEY[periodKey]) {
+        setPeriod(periodKey, false);
+        setTimeout(() => jump(document.getElementById('period-' + periodKey)), 160);
+      } else {
+        setTimeout(() => jump(document.getElementById(hash)), 160);
+      }
+    }
+  }
+
+  init();
+})();
+
+  </script>
+</body>
+</html>
